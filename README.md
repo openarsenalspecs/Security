@@ -21,9 +21,9 @@ Together, these specifications also establish a broader security ecosystem that 
 
 ## Security Specs:
 
-- **Aurea — AI-powered IaC security tool**  
+- [**Aurea Module Specification**](https://github.com/openarsenalspecs/Security/blob/41b6a79598cc9f88d1c5934031e9288875b4d5a5/Aurea.md)    
 [https://roxanneardary.com/aurea/](https://roxanneardary.com/aurea/)  
-Scans Terraform, Kubernetes, Docker, and Ansible for vulnerabilities, malware, and backdoors while providing automated remediation and self-healing infrastructure.
+Scans Terraform, Kubernetes, Docker, and Ansible for vulnerabilities, malware, and backdoors while providing automated remediation and self-healing infrastructure.  
 
 - [**Authensia Cloud Module Specification**](https://github.com/openarsenalspecs/Security/blob/3a30eabe4e2b8e8b8ad7a1fbdc477a4848708260/Authensia%20Cloud.md)    
 [https://roxanneardary.com/authensiacloud/](https://roxanneardary.com/authensiacloud/)  
