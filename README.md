@@ -49,7 +49,7 @@ Replaces passwords with device-bound cryptographic identities, passkeys, and phi
 [https://roxanneardary.com/cyberchimera/](https://roxanneardary.com/cyberchimera/)  
 Multi-agent cybersecurity system for predicting, simulating, and responding to threats with both offensive and defensive capabilities.  
 
-- [**EmailXpose Module Specification**](https://github.com/openarsenalspecs/Security/blob/4ac0c05a153d63cc4b923e59bc25fea699d79748/EmailXpose.md)    
+- [**EmailXpose Module Specification**](https://github.com/openarsenalspecs/Security/blob/f171a48ab3b40ba365fabe57fcd53c0d7cd19f46/EmailXpose.md)  
 [https://roxanneardary.com/emailxpose/](https://roxanneardary.com/emailxpose/)  
 Detects phishing, spam, scams, and malware across text, images, and video content in email systems.  
 
