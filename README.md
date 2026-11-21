@@ -19,6 +19,26 @@ This collection of specifications defines a unified framework for privacy-preser
 
 Together, these specifications also establish a broader security ecosystem that spans application security, infrastructure hardening, compliance automation, and threat intelligence. They introduce mechanisms for continuous verification, automated remediation, behavior-based detection, and provenance tracking to support both defensive and operational transparency at scale. A Specification Branding License is available and negotiable for organizations that wish to deploy these systems in attribution-free environments, enabling commercial or institutional use cases while preserving flexibility in branding and integration requirements.  
 
+---
+
+### Specification FAQs
+
+**The Open Arsenal specifications are designed as foundations, not disposable products.** They define reusable architectures that can be implemented, extended, combined, modified, and adapted to changing technologies and real-world requirements. Modular design allows individual capabilities to evolve without forcing an entire system to be replaced, while vendor-neutral architecture helps preserve independence and interoperability.
+
+**Long-term infrastructure requires long-term thinking.** Open-source licensing encourages examination, reuse, modification, and collaboration, while perpetual commercial licensing can provide organizations with lasting rights to deploy a specification without making foundational infrastructure dependent on recurring licensing renewals. The objective is to create technological foundations that can remain useful as companies, technologies, platforms, and business models change.
+
+1. [Understanding the Specifications](https://roxanneardary.com/understanding-the-specifications/)
+2. [How the Specifications Are Designed](https://roxanneardary.com/how-the-specifications-are-designed/)
+3. [Building From a Specification](https://roxanneardary.com/building-from-a-specification/)
+4. [Why Modularity Matters for the Future](https://roxanneardary.com/why-modularity-matters-for-the-future/)
+5. [Interoperability and Independence](https://roxanneardary.com/interoperability-and-independence/)
+6. [Open Source and Licensing](https://roxanneardary.com/open-source-and-licensing/)
+7. [Perpetual Licensing](https://roxanneardary.com/perpetual-licensing/)
+8. [The Bigger Vision](https://roxanneardary.com/the-bigger-vision/)
+9. [Specification Branding License](https://roxanneardary.com/specification-branding-license/)
+
+---
+
 ## Security Specs:
 
 - [**Aurea Module Specification**](https://github.com/openarsenalspecs/Security/blob/41b6a79598cc9f88d1c5934031e9288875b4d5a5/Aurea.md)    
