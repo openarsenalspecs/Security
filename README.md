@@ -41,93 +41,865 @@ Together, these specifications also establish a broader security ecosystem that 
 
 ## Security Specs:
 
-- [**Aurea Module Specification**](https://github.com/openarsenalspecs/Security/blob/41b6a79598cc9f88d1c5934031e9288875b4d5a5/Aurea.md)    
-[https://roxanneardary.com/aurea/](https://roxanneardary.com/aurea/)  
-Scans Terraform, Kubernetes, Docker, and Ansible for vulnerabilities, malware, and backdoors while providing automated remediation and self-healing infrastructure.  
+**[Acoustron](https://roxanneardary.com/acoustron/)**  
+[Current Acoustron specification](https://roxanneardary.com/acoustron-specification/)  
+Acoustron brings security, privacy, and research governance to a modular scientific acoustic research specification for sound measurement, analysis, experimentation, and simulation. Its Security, Privacy, and Research Governance Module establishes requirements for research data access controls, data encryption and secure storage, research participant privacy protection, and sensitive environmental and biological data protection.
 
-- [**Authensia Cloud Module Specification**](https://github.com/openarsenalspecs/Security/blob/3a30eabe4e2b8e8b8ad7a1fbdc477a4848708260/Authensia%20Cloud.md)    
-[https://roxanneardary.com/authensiacloud/](https://roxanneardary.com/authensiacloud/)  
-Secure cloud storage with end-to-end encryption, verifiable file integrity, and authorship proof for global access.  
+**[AeroGrid](https://roxanneardary.com/aerogrid/)**  
+[Current AeroGrid specification](https://roxanneardary.com/aerogrid-specification/)  
+AeroGrid is an open source weather drone network built for autonomous flight and real-time atmospheric data collection. Its Cybersecurity section covers end-to-end encryption, signed firmware updates, secure boot, role-based access control, multi-factor authentication, and audit logging.
 
-- [**BockadeAI Module Specification**](https://github.com/openarsenalspecs/Security/blob/2671932fb44887990e5407ceb28ebe05078a7cb9/BlockadeAI.md)  
-[https://roxanneardary.com/blockadeai/](https://roxanneardary.com/blockadeai/)  
-AI defense system protecting websites from DoS/DDoS attacks with predictive mitigation.
+**[AeroMotive](https://roxanneardary.com/aeromotive/)**  
+[Current AeroMotive specification](https://roxanneardary.com/aeromotive-specification/)  
+AeroMotive is an AI-assisted platform for designing, simulating, testing, manufacturing, and managing autonomous drones. Its Cybersecurity and Data Governance module requires secure boot, firmware integrity verification, signed updates, encrypted communications, authentication, access controls, and tamper-evident operational records.
 
-- [**CloudCommons Module Specification**](https://github.com/openarsenalspecs/Security/blob/e44db2380e2c47b9ffaad1d8ea63e648b8f0d974/CloudCommons.md)     
-[https://roxanneardary.com/cloudcommons/](https://roxanneardary.com/cloudcommons/)  
-Multi-cloud zero-trust infrastructure with end-to-end encryption, TLS 1.3/mTLS, offline-first design, and secure secrets management across cloud and edge environments.  
+**[AgoraTV](https://roxanneardary.com/agoratv/)**  
+[Current AgoraTV specification](https://roxanneardary.com/agoratv-specification/)  
+AgoraTV is an open-source, democratically governed broadcasting platform for independent public media with multilingual accessibility. Its Security & Privacy Module protects users and platform integrity through encrypted communications, secure authentication, privacy controls, abuse prevention, and security auditing.
 
-- **CryptaVault — Zero-knowledge encrypted storage**  
-[https://roxanneardary.com/cryptavault/](https://roxanneardary.com/cryptavault/)  
-Encrypted cloud storage system with zero-knowledge architecture, cross-device sync, and compression. 
+**[AllPost](https://roxanneardary.com/allpost/)**  
+[Current AllPost specification](https://roxanneardary.com/allpost-specification/)  
+AllPost is a self-hostable social publishing system built around secure authentication, encrypted data, modular plugins, and multi-workspace collaboration. Its Plugin Security Module establishes security boundaries between plugins and the core application, alongside its Authentication and Identity Module and Secret Management Module.
 
-- [**CryptoGate Module Specification**](https://github.com/openarsenalspecs/Security/blob/3f4f674f0d83eb606867e16fd2e0a9289cf1112e/CryptoGate.md)  
-[https://roxanneardary.com/cryptogate/](https://roxanneardary.com/cryptogate/)  
-Replaces passwords with device-bound cryptographic identities, passkeys, and phishing-resistant authentication.  
+**[AppNest](https://roxanneardary.com/appnest/)**  
+[Current AppNest specification](https://roxanneardary.com/appnest-specification/)  
+AppNest is an open-source app marketplace and hosting platform for discovering, reviewing, and securely downloading trusted apps across Windows, macOS, Linux, Android, iOS, and web. Its Security Plugins cover optional security and verification integrations, vulnerability databases, certificate authorities, signature systems, software bill of materials analysis, and supply chain verification.
 
-- [**CyberChimera Module Specification**](https://github.com/openarsenalspecs/Security/blob/60e91186bbab58480a8d91109e23ab2f4be5e991/CyberChimera.md)     
-[https://roxanneardary.com/cyberchimera/](https://roxanneardary.com/cyberchimera/)  
-Multi-agent cybersecurity system for predicting, simulating, and responding to threats with both offensive and defensive capabilities.  
+**[Architecture Intelligence Module](https://roxanneardary.com/architecture-intelligence-module/)**  
+[Current Architecture Intelligence Module specification](https://roxanneardary.com/architecture-intelligence-module-specification/)  
+Architecture Intelligence Module analyzes processor, graphics, AI accelerator, and chiplet architectures for performance, workload behavior, bottlenecks, simulation, and optimization. Its Architecture Security Module protects architecture analysis data, telemetry, configurations, and analytical results.
 
-- [**EmailXpose Module Specification**](https://github.com/openarsenalspecs/Security/blob/f171a48ab3b40ba365fabe57fcd53c0d7cd19f46/EmailXpose.md)  
-[https://roxanneardary.com/emailxpose/](https://roxanneardary.com/emailxpose/)  
-Detects phishing, spam, scams, and malware across text, images, and video content in email systems.  
+**[Aurea](https://roxanneardary.com/aurea/)**  
+[Current Aurea specification](https://roxanneardary.com/aurea-specification/)  
+Aurea is an open-source, AI-powered Infrastructure-as-Code security platform for automated vulnerability detection, compliance, remediation, and CI/CD testing. Its Cloud Security Module provides cloud infrastructure security analysis across AWS, Microsoft Azure, Google Cloud, OpenStack, and hybrid environments, including cloud account, project, and resource analysis and cloud posture analysis.
 
-- [**GuardianNX Module Specification**](https://github.com/openarsenalspecs/Security/blob/6b8200c5cf26728d006b87013f76432c50420c31/GuardianNX.md)    
-[https://roxanneardary.com/guardiannx/](https://roxanneardary.com/guardiannx/)  
-Privacy-first home security system with encrypted edge AI surveillance and decentralized architecture.
+**[Aureon](https://roxanneardary.com/aureon/)**  
+[Current Aureon specification](https://roxanneardary.com/aureon-specification/)  
+Aureon is an open modular wearable platform that combines customizable health monitoring and smart jewelry with personal safety, automation, and artistic design. Its Security Module covers secure boot, signed firmware, hardware keys, authentication, encrypted communication, encrypted storage, and key rotation.
 
-- [**Keyra Module Specification**](https://github.com/openarsenalspecs/Security/blob/46b9b144ab6d987a42352c3d07c63115612c0b14/Keyra.md)    
-[https://roxanneardary.com/keyra/](https://roxanneardary.com/keyra/)  
-Authentication platform using quantum-safe cryptographic keys instead of traditional passwords.  
+**[AuroraDNS](https://roxanneardary.com/auroradns/)**  
+[Current AuroraDNS specification](https://roxanneardary.com/auroradns-specification/)  
+AuroraDNS provides decentralized internet naming through independent registries, peer-to-peer resolution, privacy protections, and community-governed namespaces. Its AuroraShield module provides mandatory security, encryption, and privacy protection, including authenticated access, secure key management, anti-spoofing and anti-hijacking defenses, incident response, and security audit records.
 
-- **OriginSeal — AI provenance infrastructure**  
-[https://roxanneardary.com/originseal/](https://roxanneardary.com/originseal/)  
-System for tracking attribution, lineage, and authenticity of AI-generated content.
+**[Authensia](https://roxanneardary.com/authensia/)**  
+[Current Authensia specification](https://roxanneardary.com/authensia-specification/)  
+Authensia is a secure file storage specification for immutable, encrypted, and auditable files with cryptographic ownership and long-term preservation. Its Hardware Security Plugin covers hardware-backed cryptographic capabilities, including TPM, Secure Enclave, hardware security modules, hardware-backed key storage, and hardware-backed identity verification.
 
-- [**PrivyKey Module Specification**](https://github.com/openarsenalspecs/Security/blob/2a4f455e7c87073498590e5227652fe3e790877b/PrivyKey.md)  
-[https://roxanneardary.com/privykey/](https://roxanneardary.com/privykey/)  
-Secure 2FA application with local zero-knowledge vault storage for authentication codes.
+**[Authensia Cloud](https://roxanneardary.com/authensiacloud/)**  
+[Current Authensia Cloud specification](https://roxanneardary.com/authensia-cloud-specification/)  
+Authensia Cloud is an open-source encrypted cloud storage platform designed so the storage host cannot decrypt user file contents. Its zero-knowledge design provides verifiable ownership, cryptographic integrity, privacy, and interoperability across its encrypted storage.
 
-- [**ProofLayer Module Specification**](https://github.com/openarsenalspecs/Security/blob/359baf43e47f6ca252beec2cf20c79c5c0e549b2/ProofLayer.md)    
-[https://roxanneardary.com/prooflayer/](https://roxanneardary.com/prooflayer/)  
-Real-time SOC 2/SOC 3 compliance system with automated evidence collection, control mapping, transparency dashboards, and machine-readable trust verification endpoints.  
+**[Autonomo](https://roxanneardary.com/autonomo/)**  
+[Current Autonomo specification](https://roxanneardary.com/autonomo-specification/)  
+Autonomo is an AI-powered lending and underwriting platform for borrower evaluation, income and asset verification, employment-stability forecasting, financial-risk analysis, and smart-contract loan automation. Its Identity, Security and Compliance module provides secure account registration with multi-factor authentication, identity verification, KYC and AML workflows, and encryption at rest and in transit.
 
-- [**Protego Module Specification**](https://github.com/openarsenalspecs/Security/blob/70108bbf3e431c7581f45aec2f34e160896e52fa/Protego.md)  
-[https://roxanneardary.com/protego/](https://roxanneardary.com/protego/)   
-Browser protection system that blocks tracking, unsafe extensions, and deceptive consent mechanisms.   
+**[Autonomous Loop](https://roxanneardary.com/autonomous-loop/)**  
+[Current Autonomous Loop specification](https://roxanneardary.com/autonomous-loop-specification/)  
+Autonomous Loop is a private, self-hosted operating system for improving AI systems in local, on-premises, private-cloud, and air-gapped environments, designed to keep data and telemetry within the configured organizational environment. Its Security and Privacy module and Advanced Security Plugins cover encryption, secret management, PII redaction, access controls, audit trails, and artifact signature verification.
 
-- [**PublicSafe Module Specification**](https://github.com/openarsenalspecs/Security/blob/4bfe47cbc15e3bdd40873ab1a3bad081e43f1f66/PublicSafe.md)    
-[https://roxanneardary.com/publicsafe/](https://roxanneardary.com/publicsafe/)  
-Encrypts sensitive data locally before transmission to protect user privacy.  
+**[Axis Intelligence](https://roxanneardary.com/axis-intelligence/)**  
+[Current Axis Intelligence specification](https://roxanneardary.com/axis-intelligence-specification/)  
+Axis Intelligence is an open-source ambient AI platform with local AI, custom voice cloning, real-time search, spatial audio, smart home control, media, and education modules. Its Security and Privacy Module provides platform-level protection with local-first processing, authentication, permission management, encrypted storage and communications, privacy zones, and audit logging.
 
-- [**QuantumSanctum Module Specification**](https://github.com/openarsenalspecs/Security/blob/98255ec9d32a4618f388a49d581f7f747a866b21/QuantumSanctum.md)    
-  https://roxanneardary.com/quantumsanctum/  
-QuantumSanctum is a human-centric, end-to-end encrypted digital ecosystem unifying secure storage, AI collaboration, and privacy-first computing. It provides a comprehensive open-source platform for protected digital interactions.
+**[Axis Juris](https://roxanneardary.com/axisjuris/)**  
+[Current Axis Juris specification](https://roxanneardary.com/axisjuris-specification/)  
+For secure legal research, Axis Juris is an open-source AI legal intelligence system covering patent law, case law, and jurisdiction-aware analysis with source cross-referencing and conflict detection. Its Security & Privacy Module protects user information and legal research materials with local-first and self-hosted deployment, user-controlled data, encryption support, authentication integration, role-based access control, workspace permissions, audit logging, secure API access, and secrets management.
 
-- [**SafeForge Module Specification**](https://github.com/openarsenalspecs/Security/blob/8bef6d31269cf907bc07dc7ea59bedf5f7bfb380/SafeForge.md)    
-[https://roxanneardary.com/safeforge/](https://roxanneardary.com/safeforge/)  
-Sandboxed mobile application platform with encrypted data storage and automated malware detection.
+**[AxonBot](https://roxanneardary.com/axonbot/)**  
+[Current AxonBot specification](https://roxanneardary.com/axonbot-specification/)  
+AxonBot is an open-source robotics and IoT interface built around encrypted communications, secure identity, and least-privilege access. Its Security and Identity Module provides mutual authentication, certificate-based identity, multi-factor authentication, zero-trust controls, and tamper-evident audit records, with Advanced Security Plugins for threat detection and hardware-backed identity.
 
-- **Securekit — Zero-trust security kernel**  
-[https://roxanneardary.com/securekit/](https://roxanneardary.com/securekit/)  
-Protocol-agnostic security kernel enabling sandboxed and zero-trust AI tool execution.
+**[Beacon](https://roxanneardary.com/beacon/)**  
+[Current Beacon specification](https://roxanneardary.com/beacon-specification/)  
+Beacon is an open-source, AI-powered cybersecurity platform for detecting, containing, removing, and recovering from malware and other digital threats. Its core modules cover antivirus protection, real-time system protection, ransomware defense, threat analysis, digital forensics, sandboxing, and community threat intelligence.
 
-- [**SelfRoot Module Specification**](https://github.com/openarsenalspecs/Security/blob/aff14899f0287b95b0307a1d91030565d10e1b1f/SelfRoot.md)    
-[https://roxanneardary.com/selfroot/](https://roxanneardary.com/selfroot/)  
-Passwordless authentication system that converts live human presence into cryptographic proof using locally processed biometrics, challenge-response flows, and secure enclave support without centralized identity storage. 
+**[BlockadeAI](https://roxanneardary.com/blockadeai/)**  
+[Current BlockadeAI specification](https://roxanneardary.com/blockadeai-specification/)  
+BlockadeAI defends websites and online services against evolving denial-of-service and distributed denial-of-service attacks with AI-powered detection, adaptive mitigation, and predictive threat intelligence. It provides your digital moat, powered by AI, built for the persistent problem that any website or online service that gains visibility eventually becomes a target.
 
-- **Semantic Firewall — Zero-trust privacy layer**  
-[https://roxanneardary.com/semantic-firewall/](https://roxanneardary.com/semantic-firewall/)  
-Zero-trust privacy layer that transforms prompts before they reach an LLM using deterministic tokenization, local redaction of sensitive data, prompt minimization, and rehydration so AI processes abstracted intent only while keeping data local and protected.
+**[BlockHearth](https://roxanneardary.com/blockhearth/)**  
+[Current BlockHearth specification](https://roxanneardary.com/blockhearth-specification/)  
+BlockHearth is an open-source property title custody platform that records ownership histories on a blockchain for immutable evidence, secure deed verification, and trusted transfers. Its Security, Privacy, and Data Governance module encrypts sensitive information in transit and at rest, keeps confidential documents off public blockchains, and provides access controls, multifactor authentication, cryptographic key management, audit trails, and security incident reporting.
 
-- **Sentryx — Encrypted distributed backup system**  
-[https://roxanneardary.com/sentryx/](https://roxanneardary.com/sentryx/)  
-Secure distributed backup system using encrypted storage for resilient data protection.
+**[Blueprint Companion](https://roxanneardary.com/blueprint-companion/)**  
+[Current Blueprint Companion specification](https://roxanneardary.com/blueprint-companion-specification/)  
+Blueprint Companion is an AI-powered home design and construction platform whose plans, budgets, and building guidance are built around owner control of project data. Its Privacy, Security, and Data Ownership core module provides encrypted project storage, secure authentication, role-based access controls, audit logs, and secure backup and recovery.
 
-- [**ShieldGrid Module Specification**](https://github.com/openarsenalspecs/Security/blob/6bf4c7397c4d1af6351c6a5b2de29f95ab8e6a6a/ShieldGrid.md)  
-[https://roxanneardary.com/shieldgrid/](https://roxanneardary.com/shieldgrid/)  
-Autonomous defense platform that turns devices into a unified security network with behavior-based anomaly detection, containment, quarantine, and self-healing updates.
+**[BranchWeb](https://roxanneardary.com/branchweb/)**  
+[Current BranchWeb specification](https://roxanneardary.com/branchweb-specification/)  
+BranchWeb is an open-source, AI-powered platform that transforms GitHub and GitLab repositories into interactive visual trees and generated websites with protected repository access and site privacy. Its Security, Privacy, and Permissions Module secures repository credentials and access tokens with least-privilege access, role-based controls, private-repository separation, plugin permission validation and isolation, and suspicious-activity reporting.
+
+**[BuildVerity](https://roxanneardary.com/buildverity/)**  
+[Current BuildVerity specification](https://roxanneardary.com/buildverity-specification/)  
+BuildVerity is a residential property inspection and verification specification that protects lifelong condition records, photographic evidence, and owner information for insurers and buyers. Its Data Integrity, Privacy, and Record Management core module provides authorized, role-based access, disclosure history, version control, and protection against unauthorized modification or deletion.
+
+**[CampGrid](https://roxanneardary.com/campgrid/)**  
+[Current CampGrid specification](https://roxanneardary.com/campgrid-specification/)  
+CampGrid coordinates campground sites, private owners, rentals, shared expenses, and financial records in one modular management specification. Its Security and Permissions module provides configurable access control with authentication, role-based authorization, audit logging, data encryption, and secure backups.
+
+**[CareerForge](https://roxanneardary.com/careerforge/)**  
+[Current CareerForge specification](https://roxanneardary.com/careerforge-specification/)  
+CareerForge is an AI-powered platform for assessing career longevity and planning personalized professional paths from skills, technology, patent, and workforce evidence. Its Data Governance, Security, and Privacy Module protects personal career data with secure authentication, role-based access controls, encryption, consent management, and audit logging.
+
+**[Carenex](https://roxanneardary.com/carenex/)**  
+[Current Carenex specification](https://roxanneardary.com/carenex-specification/)  
+Carenex is a privacy-focused health insurance intelligence platform that analyzes plans, claims, provider networks, prescription requirements, and insurer performance. Its Privacy, Security & Compliance Module provides HIPAA safeguards, end-to-end encryption, access controls, audit logs, anonymization, and incident response.
+
+**[CashOps](https://roxanneardary.com/cashops/)**  
+[Current CashOps specification](https://roxanneardary.com/cashops-specification/)  
+CashOps is a modular AI personal finance optimizer designed to protect financial information and execution authority while managing cash, safe yield, liquidity, and bill payments. Its Security Module protects financial information and execution authority.
+
+**[Cereba](https://roxanneardary.com/cereba/)**  
+[Current Cereba specification](https://roxanneardary.com/cereba-specification/)  
+Cereba is a personalized AI collaboration and knowledge-management platform with secure storage for conversations, documents, projects, and portable personal data. Its Security, Privacy, and Access Control module provides encryption-first storage with AES-256-GCM and Argon2id key derivation, while Authentication and Session Protection requires two-factor authentication and supports TOTP and FIDO2 or WebAuthn security keys.
+
+**[Chainly](https://roxanneardary.com/chainly/)**  
+[Current Chainly specification](https://roxanneardary.com/chainly-specification/)  
+Chainly exposes hidden post-login data sharing by tracing how user data moves to third parties and flagging recipients that privacy disclosures do not explain. Its User Authorization and Session Monitoring and Invisible Recipient Detection modules monitor authorized login sessions and identify potentially undisclosed recipients, while its Data Flow Replay and Forensics module preserves event integrity through timestamps, cryptographic hashes, and verifiable audit records.
+
+**[ChainPilot](https://roxanneardary.com/chainpilot/)**  
+[Current ChainPilot specification](https://roxanneardary.com/chainpilot-specification/)  
+ChainPilot helps Solana developers create protocols through AI-assisted smart contract generation, testing, deployment, and upgrade management. Its Security Analysis and Verification module checks account ownership, signer and authorization boundaries, unsafe substitutions, privilege escalation, and other smart contract vulnerability patterns.
+
+**[ChronicleCRM](https://roxanneardary.com/chroniclecrm/)**  
+[Current ChronicleCRM specification](https://roxanneardary.com/chroniclecrm-specification/)  
+ChronicleCRM is an AI-native, modular relationship intelligence platform built around traceable, human-accountable records with protected prospect and business relationship data. Its Security and Data Protection Module provides encryption, role-based access control, multi-factor authentication, secure document storage, tenant isolation, and security event monitoring.
+
+**[CipherCommand](https://roxanneardary.com/ciphercommand/)**  
+[Current CipherCommand specification](https://roxanneardary.com/ciphercommand-specification/)  
+CipherCommand is a zero-trust executive platform designed to keep leadership data encrypted and access tightly controlled. Its Identity and Access module manages authentication, authorization, sessions, devices, and organizational membership, while its plugin security framework sets boundaries for extensions and external integrations.
+
+**[CipherMind](https://roxanneardary.com/ciphermind/)**  
+[Current CipherMind specification](https://roxanneardary.com/ciphermind-specification/)  
+CipherMind is a privacy-first specification for human-controlled AI and multi-agent networks, built around secure authentication, persistent conversations, device syncing, and transparent decision making. Its Security Module covers prompt injection detection, tool injection detection, malicious document detection, malicious instruction detection, data exfiltration detection, credential theft detection, and unauthorized tool access detection.
+
+**[Ciphra](https://roxanneardary.com/ciphra/)**  
+[Current Ciphra specification](https://roxanneardary.com/ciphra-specification/)  
+Ciphra is an open-source, zero-knowledge authentication platform for creating, storing, retrieving, and entering unique credentials for websites, applications, and financial accounts. Its Universal Security Core coordinates authentication, encryption, credential management, and permission-based access, while Security Monitoring and Threat Detection monitors security events and identifies potential threats to user credentials and accounts.
+
+**[CIRCUITRY](https://roxanneardary.com/circuitry/)**  
+[Current CIRCUITRY specification](https://roxanneardary.com/circuitry-specification/)  
+CIRCUITRY is an open-source, upgradeable gaming system designed to unite modern hardware, universal compatibility, and emulation of classic games. Its Security and Privacy Module provides secure boot, verified updates, application sandboxing, permission controls, encrypted user data and network communications, vulnerability monitoring, audit logging, and incident recovery.
+
+**[Cirra Chat](https://roxanneardary.com/cirra-chat/)**  
+[Current Cirra Chat specification](https://roxanneardary.com/cirra-chat-specification/)  
+Cirra Chat unifies conversations across messaging providers in an extensible platform built around privacy, reliability, and user control. Its Privacy and Security Core includes encryption-ready architecture, secure transport and credential handling, authentication isolation, session and device management, permission controls, and security event logging.
+
+**[CivicAssure](https://roxanneardary.com/civicassure/)**  
+[Current CivicAssure specification](https://roxanneardary.com/civicassure-specification/)  
+CivicAssure is an insurance transparency platform designed to detect billing discrepancies and coverage inconsistencies without exposing personal information. Its Secure Identity and Privacy Management module provides authentication, multi-factor authentication, secure sessions, access permissions, pseudonymous identities, and cryptographic key management.
+
+**[CivicOS AI](https://roxanneardary.com/civicos-ai/)**  
+[Current CivicOS AI specification](https://roxanneardary.com/civicos-ai-specification/)  
+CivicOS AI is an open-source AI operating system for interoperable autonomous systems, unifying intelligence, automation, agents, and workflows with controlled execution. Its Security Core provides trust, accountability, and controlled execution, including role-based access control, agent permission management, tool authorization policies, secure execution boundaries, audit logging, and decision traceability.
+
+**[CivicProof](https://roxanneardary.com/civicproof/)**  
+[Current CivicProof specification](https://roxanneardary.com/civicproof-specification/)  
+CivicProof is an open-source identity verification commons that protects identity documents, biometric checks, and credentials without centralizing personal data. Its Security and Threat Protection Module provides zero-trust architecture, secure and multi-factor authentication, passkey support, replay resistance, credential forgery detection, and deepfake and synthetic identity detection.
+
+**[CiviKey](https://roxanneardary.com/civikey/)**  
+[Current CiviKey specification](https://roxanneardary.com/civikey-specification/)  
+CiviKey protects decentralized citizenship and vital record verification against cyberattacks, compromised institutions, and malicious insiders. Its Security Monitoring and Incident Response module provides continuous monitoring, intrusion detection, credential revocation, node isolation, and signed software updates.
+
+**[ClockWork](https://roxanneardary.com/clockwork/)**  
+[Current ClockWork specification](https://roxanneardary.com/clockwork-specification/)  
+ClockWork is an AGPL-3.0+ platform for transparent professional services, combining fair lead distribution with hourly billing and AI-powered dispatch. Its Security & Privacy Framework provides end-to-end encrypted communication, secure authentication, role-based access control, immutable audit logs, and GDPR/CCPA compliance support.
+
+**[CloudCommons](https://roxanneardary.com/cloudcommons/)**  
+[Current CloudCommons specification](https://roxanneardary.com/cloudcommons-specification/)  
+CloudCommons is an AI-driven, fully encrypted infrastructure platform for secure multi-cloud, hybrid, local, and edge computing. Its zero-trust infrastructure provides fully encrypted, secure multi-cloud, hybrid, local, and edge computing for individuals, startups, teams, enterprises, and governments.
+
+**[CodeTraceAI](https://roxanneardary.com/codetraceai/)**  
+[Current CodeTraceAI specification](https://roxanneardary.com/codetraceai-specification/)  
+CodeTraceAI is an open-source AI system that merges software concepts and protocols and generates fresh modern code with security validation and human control. Its Security Core evaluates generated software and merged concepts, including vulnerability scanning, secure coding recommendations, dependency risk analysis, API security review, configuration security checks, and AI-assisted security improvements.
+
+**[Cognimatrix](https://roxanneardary.com/cognimatrix/)**  
+[Current Cognimatrix specification](https://roxanneardary.com/cognimatrix-specification/)  
+Cognimatrix is an open-source distributed machine intelligence architecture that connects modular knowledge, datasets, models, agents, provenance, tasks, and workflows under specified security capabilities. Its security capabilities must support authentication, authorization, role-based and attribute-based access, encryption, integrity protection, tamper detection, key management, tenant isolation, security logging, abuse detection, and threat monitoring.
+
+**[Cognisphere](https://roxanneardary.com/cognisphere/)**  
+[Current Cognisphere specification](https://roxanneardary.com/cognisphere-specification/)  
+Cognisphere is a hardware-adaptive, downloadable AI platform built around multiple models, expandable intelligence modules, user customization, and comprehensive encryption and user-data protection. Its Cybersecurity and Privacy Intelligence plugin covers security research, vulnerability analysis, privacy assessment, defensive security monitoring, threat intelligence analysis, and secure configuration recommendations.
+
+**[CoinCompass](https://roxanneardary.com/coincompass/)**  
+[Current CoinCompass specification](https://roxanneardary.com/coincompass-specification/)  
+CoinCompass helps households build financial knowledge while learning to protect accounts, recognize scams, and avoid deceptive financial products. Its Consumer Protection and Financial Security Module covers phishing and identity theft awareness, account and card protection, privacy, fraud prevention checklists, and reporting suspected fraud.
+
+**[CommonGuard](https://roxanneardary.com/commonguard/)**  
+[Current CommonGuard specification](https://roxanneardary.com/commonguard-specification/)  
+CommonGuard is an open-source AI trademark intelligence platform that detects potential infringement and preserves evidence for human-reviewed enforcement, with security controls for investigation data across the web. Its Security Module protects investigation data with role-based permissions, multi-factor and API authentication, audit logging, encryption, session management, and secure evidence storage, and its Threat Intelligence Plugin tracks known bad actors, blacklists, watchlists, fraud indicators, and threat feeds.
+
+**[CommonVote System](https://roxanneardary.com/commonvote-system/)**  
+[Current CommonVote System specification](https://roxanneardary.com/commonvote-system-specification/)  
+CommonVote System supports jurisdiction-adaptable elections through encrypted, tokenized voting and blockchain-based verification. Its Security Core implements a zero-trust model with service authentication, threat detection interfaces, security policy enforcement, tamper detection, and security auditing.
+
+**[ConstructAI](https://roxanneardary.com/constructai/)**  
+[Current ConstructAI specification](https://roxanneardary.com/constructai-specification/)  
+ConstructAI is an open-source AI-powered DIY platform for learning to build, repair, restore, and maintain physical objects with step-by-step text, visual guides, 3D models, and troubleshooting help. Its Privacy, Security, and User Data Module provides local-first data handling, encryption of sensitive information, secure authentication, granular sharing permissions, and protection against malicious instructional content.
+
+**[ContactIQ](https://roxanneardary.com/contactiq/)**  
+[Current ContactIQ specification](https://roxanneardary.com/contactiq-specification/)  
+ContactIQ is an AI-powered contact management application designed for secure organization, synchronization, and controlled access to contact records. Its Encrypted Data Storage and Privacy module and Advanced Security plugin provide end-to-end encryption, secure device authentication, biometric and passkey options, and protection against unauthorized access.
+
+**[Credence](https://roxanneardary.com/credence/)**  
+[Current Credence specification](https://roxanneardary.com/credence-specification/)  
+Borrowers and lenders meet on Credence, an open-source peer-to-peer lending platform with encrypted communications, mandatory KYC, 2FA, and Autonomo-powered smart contracts. Its Security Monitoring & Fraud Prevention module provides continuous security monitoring with AI-assisted suspicious activity detection, fraudulent account detection, and tamper-evident audit logs.
+
+**[CryptaVault](https://roxanneardary.com/cryptavault/)**  
+[Current CryptaVault specification](https://roxanneardary.com/cryptavault-specification/)  
+CryptaVault is an open-source, privacy-first cloud storage platform designed so no server, provider, or administrator can access user content. Its zero-knowledge architecture provides distributed storage with complete user ownership of encryption keys.
+
+**[CryptoCradle](https://roxanneardary.com/cryptocradle/)**  
+[Current CryptoCradle specification](https://roxanneardary.com/cryptocradle-specification/)  
+CryptoCradle is an open-source global startup accelerator designed for transparent funding, fractional investment, and protected financial operations. Its Security Core covers multi-factor authentication, passkeys, WebAuthn, hardware security keys, API and application security, secret management, security monitoring, intrusion detection, vulnerability scanning, and incident response.
+
+**[CryptoGate](https://roxanneardary.com/cryptogate/)**  
+[Current CryptoGate specification](https://roxanneardary.com/cryptogate-specification/)  
+CryptoGate is a self-hostable authentication platform that replaces traditional password-based authentication models with cryptographic identity, encrypted credentials, and device-bound keys. It provides secure, privacy-first identity verification through zero-knowledge login, cryptographic identity, passkeys, multi-device security, encryption, and self-hosted authentication.
+
+**[Custos](https://roxanneardary.com/custos/)**  
+[Current Custos specification](https://roxanneardary.com/custos-specification/)  
+Custos is an open-source physical security intelligence platform that unifies AI vision, identity management, and Zero Trust controls for homes, campuses, municipalities, and critical infrastructure. Its Security Operations Center covers AI-Assisted Operations, security dashboards, threat prioritization, incident management, alert management, automated investigations, and post-incident analysis.
+
+**[CyberChimera](https://roxanneardary.com/cyberchimera/)**  
+[Current CyberChimera specification](https://roxanneardary.com/cyberchimera-specification/)  
+CyberChimera is an autonomous cybersecurity intelligence platform combining AI security analysis, threat intelligence, offensive security, defensive operations, automation, and extensible plugins. Its Security Platform protects CyberChimera itself with features including Hardware Security Module (HSM) integration, post-quantum cryptography, digital signatures, supply chain verification, plugin verification, a secure update framework, and immutable audit logs.
+
+**[DataLyra](https://roxanneardary.com/datalyra/)**  
+[Current DataLyra specification](https://roxanneardary.com/datalyra-specification/)  
+DataLyra is a privacy-first, self-hosted AI data platform with end-to-end encryption for secure analytics and multi-source querying. Its Security Layer Module provides an end-to-end encryption engine, local-only key management, role-based access control, and audit logging.
+
+**[DocRewrite](https://roxanneardary.com/docrewrite/)**  
+[Current DocRewrite specification](https://roxanneardary.com/docrewrite-specification/)  
+DocRewrite protects documents and original content during AI-assisted search, processing, and rewriting. Its Content Security and Integrity Module protects documents and preserves the integrity of original content, with optional encryption at rest, encryption for network communications, secure document upload and processing, and configurable local-only processing.
+
+**[E2EAuth](https://roxanneardary.com/e2eauth/)**  
+[Current E2EAuth specification](https://roxanneardary.com/e2eauth-specification/)  
+E2EAuth is an open-source authenticator that protects TOTP and HOTP credentials with local-first security, encrypted device synchronization, and trusted-contact recovery. Its Hardware Security Plugin supports compatible hardware-backed key protection where available.
+
+**[Echometrix](https://roxanneardary.com/echometrix/)**  
+[Current Echometrix specification](https://roxanneardary.com/echometrix-specification/)  
+Echometrix is an open-source ultrasound imaging and AI-assisted analysis specification with modular clinical imaging capabilities and protections for imaging information. Its Security, Privacy & Governance module provides patient data privacy controls, authentication and authorization, and secure data exchange.
+
+**[EdgeGateway](https://roxanneardary.com/edgegateway/)**  
+EdgeGateway is an open modular specification for secure edge device onboarding, identity management, and lifecycle governance in zero-trust edge infrastructure. Optional plugins can extend it with supply chain security, alongside AI-driven optimization, digital twins, edge federation, marketplace capabilities, remote operations, and event-driven service communication.
+
+**[EmailXpose](https://roxanneardary.com/emailxpose/)**  
+[Current EmailXpose specification](https://roxanneardary.com/emailxpose-specification/)  
+EmailXpose is an open source AI email security platform for explainable email threat intelligence across text, images, video, symbolism, and context. Its Privacy & Security Module shall enforce privacy-preserving and secure processing throughout the application.
+
+**[EviAI](https://roxanneardary.com/eviai/)**  
+[Current EviAI specification](https://roxanneardary.com/eviai-specification/)  
+EviAI is a self-contained, encrypted trusted intelligence platform built around secure memory, user-controlled data, and verified AI answers with source citations. Its Core Security Module provides the security foundation for all EviAI operations, including end-to-end encryption, encrypted database storage, encrypted embeddings, encrypted archives, secure key management, and hardware security key support.
+
+**[FarmLedger](https://roxanneardary.com/farmledger/)**  
+[Current FarmLedger specification](https://roxanneardary.com/farmledger-specification/)  
+FarmLedger is an open-source AI-powered platform for direct producer-to-buyer commerce, future harvest pre-orders, smart contracts, payments, and fulfillment. Its Security Module provides authentication, authorization, monitoring, and security controls, including multi-factor authentication, role-based permissions, encryption, audit logs, and API authentication.
+
+**[FederAI](https://roxanneardary.com/federai/)**  
+[Current FederAI specification](https://roxanneardary.com/federai-specification/)  
+FederAI pairs privacy and security features with low-bit computation, sparse intelligence, federated learning, and distributed inference in an open-source, modular AI framework. Its Security Module protects model execution, distributed communication, and federated updates.
+
+**[FederNet](https://roxanneardary.com/federnet/)**  
+[Current FederNet specification](https://roxanneardary.com/federnet-specification/)  
+FederNet is an open-source specification for secure application-to-application communication across devices without dependence on a single operator or infrastructure. Its Privacy and Authorization Modules minimize metadata and control peer, application, device, and resource permissions, while its Post-Quantum Security Plugin supports hybrid cryptographic sessions.
+
+**[FlexiPrice](https://roxanneardary.com/flexiprice/)**  
+[Current FlexiPrice specification](https://roxanneardary.com/flexiprice-specification/)  
+FlexiPrice is an open-source dynamic pricing platform that protects pricing data, user configurations, and integrations while generating market-based price recommendations. Its Security and Access Control Module provides role-based access control, secure authentication and authorization, API credential protection, rate limiting, and security audit records.
+
+**[FloraForge](https://roxanneardary.com/floraforge/)**  
+[Current FloraForge specification](https://roxanneardary.com/floraforge-specification/)  
+For secure landscape project records, FloraForge is an open-source AI platform that visualizes properties in 3D and plans permaculture, perennial, and edible plantings. Its Data Security, Privacy, and Project Ownership core module provides secure authentication, encryption in transit and at rest, role-based access, audit records, and user-controlled sharing.
+
+**[FortiMind](https://roxanneardary.com/fortimind/)**  
+[Current FortiMind specification](https://roxanneardary.com/fortimind-specification/)  
+FortiMind is an open-source, human-governed AI decision framework with encrypted workflows, transparent auditing, and mandatory human oversight. Its Security & Encryption Core provides system-wide protection through encrypted storage and communications, secure sandbox execution, insider threat detection, and cryptographic integrity verification.
+
+**[GameCommons](https://roxanneardary.com/gamecommons/)**  
+[Current GameCommons specification](https://roxanneardary.com/gamecommons-specification/)  
+Community-owned multiplayer servers are the focus of GameCommons, an open-source federated platform built around modular games and shared infrastructure. Its Security Framework provides shared security services and protections, including secure communication enforcement, secrets and certificate management, permission enforcement, and security event monitoring.
+
+**[GentleCardia](https://roxanneardary.com/gentlecardia/)**  
+[Current GentleCardia specification](https://roxanneardary.com/gentlecardia-specification/)  
+GentleCardia is an open-source, AGPL-3.0+ cardiac biosensing specification for safety-first ECG systems with protected device integrity and interoperable health data. Its Security Module protects device integrity and data.
+
+**[GeoListing](https://roxanneardary.com/geolisting/)**  
+[Current GeoListing specification](https://roxanneardary.com/geolisting-specification/)  
+GeoListing is an open AI platform for compliant real estate listing generation and publishing, with governed access to brokerage workflows and property data. Its Security and Governance Module provides role-based access control, API key management, secure prompt storage, encrypted configuration storage, and data retention controls.
+
+**[GovernanceFabric](https://roxanneardary.com/governancefabric/)**  
+[Current GovernanceFabric specification](https://roxanneardary.com/governance-fabric-specification/)  
+GovernanceFabric applies policy enforcement, continuous monitoring, and audit compliance to accountable AI operations in an open AI governance specification. Its AI Supply Chain Security Plugin tracks external AI dependencies, including third-party model tracking, API dependency management, dataset verification, and plugin security review.
+
+**[GrantChain](https://roxanneardary.com/grantchain/)**  
+[Current GrantChain specification](https://roxanneardary.com/grantchain-specification/)  
+GrantChain is an AI-powered accountability database linking taxpayer-funded medical discoveries to pharmaceutical commercialization, prescription prices, and consumer spending for transparency and possible taxpayer restitution. Its Security, Privacy, and Governance module encrypts sensitive information, controls access, redacts personal information, and maintains audit logs and consent controls.
+
+**[GuardianNX](https://roxanneardary.com/guardiannx/)**  
+GuardianNX is a modular, AGPL-3.0+ open source home security operating system built around encrypted sensor networks, replaceable hardware, and complete user control. It provides edge AI surveillance, encrypted sensor networks, and fully replaceable hardware, eliminating vendor lock-in and keeping complete user control and privacy.
+
+**[HealthProof](https://roxanneardary.com/healthproof/)**  
+[Current HealthProof specification](https://roxanneardary.com/healthproof-specification/)  
+HealthProof is an open-source, community-driven healthcare transparency platform with mandatory privacy and security controls for documenting adverse medical events, verifying records, and analyzing treatment outcomes. Its Security, Encryption and Privacy Module establishes mandatory security and privacy requirements across every HealthProof edition, configuration, and deployment, with end-to-end encryption for sensitive document sharing, encryption at rest and in transit, multi-factor authentication, role-based access control, and comprehensive audit logging.
+
+**[HearMeOut](https://roxanneardary.com/hearmeout/)**  
+[Current HearMeOut specification](https://roxanneardary.com/hearmeout-specification/)  
+HearMeOut is a privacy-first consumer reporting platform for encrypted, verified submissions about business telephone communication and public accountability. Its Security, Encryption and Privacy module separates private identity records from public reports and provides secure authentication, role-based access control, audit logging, and security monitoring.
+
+**[HearOS](https://roxanneardary.com/hearos/)**  
+[Current HearOS specification](https://roxanneardary.com/hearos-specification/)  
+HearOS is a customizable open-source hearing assistance platform designed around modular hardware, adaptive audio processing, and accessible controls. Its Security, Privacy and Data Management Module provides secure pairing, encrypted communications, protected configuration storage, firmware integrity verification, and user-controlled data collection.
+
+**[HelixPlan](https://roxanneardary.com/helixplan/)**  
+[Current HelixPlan specification](https://roxanneardary.com/helixplan-specification/)  
+HelixPlan is an open-source spatial intelligence system that reconstructs architectural floorplans and 3D property models from walkthrough videos while keeping recordings and spatial data under user control. Its Privacy, Security, and Data Ownership Module supports local and offline processing, encrypted storage, user-controlled retention and deletion, restricted sharing, and redaction of sensitive visual information.
+
+**[HerOneiros](https://roxanneardary.com/heroneiros/)**  
+[Current HerOneiros specification](https://roxanneardary.com/heroneiros-specification/)  
+HerOneiros is a modular AI specification for private inner-awareness tools combining journaling, dreams, emotional insight, cycles, and communication assistance. Its Identity & Privacy Module and Security & Encryption Module define privacy-first authentication, permission-based access controls, end-to-end encryption, secure key management, privacy auditing, and access monitoring.
+
+**[Horizon Framework](https://roxanneardary.com/horizon-framework/)**  
+Horizon Framework is an open, modular AI architecture specification for scalable enterprise AI with verification, provenance, and a transparent audit trail for responses and agent interactions. It records AI responses, sources, retrieval methods, agent interactions, verification results, and decision processes to support accountability and compliance requirements.
+
+**[Horizon Runtime](https://roxanneardary.com/horizon-runtime/)**  
+[Current Horizon Runtime specification](https://roxanneardary.com/horizon-runtime-specification/)  
+Horizon Runtime is an open-source universal AI runtime designed to run inference, reasoning, multimodal, and agent workloads with controlled access across distributed environments. Its Security Module covers API authentication, API keys, role-based access control, permission management, tool authorization, model access controls, and tenant isolation.
+
+**[HouseLens](https://roxanneardary.com/houselens/)**  
+[Current HouseLens specification](https://roxanneardary.com/houselens-specification/)  
+HouseLens is an open-source AI property intelligence platform that protects sensitive property and user information while buyers and renters analyze disclosures, permits, zoning, and records. Its Privacy and Security Module supports secure authentication, authorization controls, encryption in transit and at rest where applicable, secure document handling, access logging, and secure deletion.
+
+**[Human Decision Specification (HDS)](https://roxanneardary.com/human-decision-specification/)**  
+Human Decision Specification (HDS) is an open, modular standard for human-guided AI that records intent, recommendations, and approvals in an auditable structure. Its Human Intent Engine guides structured questioning and intent confirmation, requiring explicit approval before recommendations or actions proceed.
+
+**[InceptID](https://roxanneardary.com/inceptid/)**  
+[Current InceptID specification](https://roxanneardary.com/inceptid-specification/)  
+InceptID is an open-source content authenticity specification designed to detect manipulation, impersonation, and unauthorized changes to digital media. Its Security & Anti-Abuse Module detects creator impersonation, provenance record forgery, metadata tampering, and fraudulent registration, with secure key management and role-based access controls.
+
+**[IntegrityLayer](https://roxanneardary.com/integritylayer/)**  
+[Current IntegrityLayer specification](https://roxanneardary.com/integritylayer-specification/)  
+IntegrityLayer is an open-source identity integrity specification that secures human verification, account authorization, and protection against impersonation and automated abuse. Its Security Module provides system-wide security controls, including strong authentication, role-based access control, fine-grained authorization, API authentication, rate limiting, abuse prevention, session security, key management, security event monitoring, incident response, and administrative access controls.
+
+**[IntelliFeed](https://roxanneardary.com/intellifeed/)**  
+[Current IntelliFeed specification](https://roxanneardary.com/intellifeed-specification/)  
+IntelliFeed is an open-source, privacy-first feed engine that gives users transparent and explainable control over how recommendations are ranked, discovered, and presented. Its Security Module covers mechanisms for protecting users, creators, administrators, and system infrastructure, including authorization controls, permission management, rate limiting, encryption support, security auditing, and audit logging.
+
+**[Intellivault](https://roxanneardary.com/intellivault/)**  
+[Current Intellivault specification](https://roxanneardary.com/intellivault-specification/)  
+Intellivault is a security-focused, open-source cryptocurrency exchange for trading, custody, fiat banking, identity verification, and compliance. Its Encryption and Data Protection and Intelligent Transaction Protection core modules, together with Security and Authentication Plugins, support zero-trust architecture, multi-factor authentication, passkeys, threat intelligence, and account takeover detection.
+
+**[Karma Isles](https://roxanneardary.com/karma-isles/)**  
+[Current Karma Isles specification](https://roxanneardary.com/karma-isles-specification/)  
+With shared island ownership and player-controlled data storage, Karma Isles is an open-source AI-powered civilization simulation game shaped by strategy, mystery, ethics, and course correction. Its Privacy, Security, and Player Ownership Module supports local-first play, player-controlled storage, encrypted multiplayer communications, secure saves, and no undisclosed telemetry.
+
+**[KeyframeAI](https://roxanneardary.com/keyframeai/)**  
+[Current KeyframeAI specification](https://roxanneardary.com/keyframeai-specification/)  
+KeyframeAI protects creative work with encrypted storage, identity and access controls, device authorization, and secure sharing. Its Privacy and Encryption Module and Identity and Access Module provide end-to-end encrypted storage, secure key management, device authorization, role-based access, and session controls.
+
+**[Keyra](https://roxanneardary.com/keyra/)**  
+[Current Keyra specification](https://roxanneardary.com/keyra-specification/)  
+Keyra is an open-source authentication platform designed to replace passwords with cryptographic identity and hardware-backed, privacy-preserving login. It replaces passwords with cryptographic identity, post-quantum security, and privacy-preserving authentication, with passwordless login, zero-knowledge authentication, secure key recovery, hardware security, and modular plugins.
+
+**[Kryptra](https://roxanneardary.com/kryptra/)**  
+[Current Kryptra specification](https://roxanneardary.com/kryptra-specification/)  
+Kryptra is a universal security specification designed to provide adaptable cryptographic protection for systems and infrastructure. Its Key Management and Lifecycle Security module protects cryptographic keys throughout their lifecycle, and its Threat Detection, Audit, and Security Monitoring module records security-relevant events and maintains tamper-evident audit records.
+
+**[LandWise](https://roxanneardary.com/landwise/)**  
+[Current LandWise specification](https://roxanneardary.com/landwise-specification/)  
+LandWise uses AI-powered property analysis, financial modeling, and personalized recommendations to help landowners identify the most profitable, sustainable, and meaningful uses for their land while protecting sensitive property information. Its User Accounts, Privacy, and Security module provides role-based access and permissions, secure authentication, and encryption of sensitive property and financial information.
+
+**[LatticePay](https://roxanneardary.com/latticepay/)**  
+[Current LatticePay specification](https://roxanneardary.com/latticepay-specification/)  
+LatticePay is local-first payment infrastructure designed to keep merchant commerce private and free from centralized surveillance. Its Identity & Authorization Module and Security & Audit Module provide cryptographic identities, role-based permissions, signed events, integrity verification, and privacy-preserving audit records.
+
+**[LibreThru](https://roxanneardary.com/librethru/)**  
+[Current LibreThru specification](https://roxanneardary.com/librethru-specification/)  
+LibreThru is an open-source drive-thru system that pairs conversational voice ordering with menu, kitchen, and restaurant administration tools. Its Security and Privacy Module provides secure module communication, role-based access controls, administrative and API authentication, encryption for sensitive information, customer privacy controls, audit logging, and protected transaction information.
+
+**[License Guardian Network](https://roxanneardary.com/license-guardian-network/)**  
+[Current License Guardian Network specification](https://roxanneardary.com/license-guardian-network-specification/)  
+License Guardian Network protects licensing evidence and provenance records while checking specification attribution and SBL compliance across websites and repositories. Its Security and Integrity Module provides cryptographic identifiers, signed provenance records, evidence integrity verification, tamper-evident audit records, access control, and audit logging.
+
+**[LicenseTrace](https://roxanneardary.com/licensetrace/)**  
+[Current LicenseTrace specification](https://roxanneardary.com/licensetrace-specification/)  
+LicenseTrace is an AI-powered semantic software provenance system that scans dependencies for known vulnerabilities, advisories, supply chain risks, and package integrity while tracing software origins and attribution. Its Security Scanner plugin analyzes known vulnerabilities, dependency advisories, supply chain risks, and package integrity.
+
+**[Linkovate](https://roxanneardary.com/linkovate/)**  
+[Current Linkovate specification](https://roxanneardary.com/linkovate-specification/)  
+Linkovate is an open-source platform for matching innovators with investors through controlled idea disclosure, smart contracts, permanent attribution, and profit sharing. Its Trust, Security and Platform Governance section establishes the security, privacy, accountability, and governance requirements applicable throughout Linkovate, including role-based access control and granular permissions, multi-factor authentication, security incident reporting and response procedures, and security reviews, vulnerability assessments, and smart contract audits.
+
+**[LocalMind](https://roxanneardary.com/localmind/)**  
+[Current LocalMind specification](https://roxanneardary.com/localmind-specification/)  
+LocalMind is a modular, locally hosted AI platform specification that keeps high-performance inference and evolving knowledge under local control on any machine. Its Security Module provides local security controls for models, modules, agents, tools, data, hardware, and network access.
+
+**[Lumina](https://roxanneardary.com/lumina/)**  
+[Current Lumina specification](https://roxanneardary.com/lumina-specification/)  
+Lumina is an open-source universal gaming platform for discovering games, supporting creators, trading digital assets, and linking players directly to distributors. Its Core Security Module makes security a foundational platform capability, including secure authentication, authorization, role-based permissions, encryption, key management, secure sessions, account protection, fraud detection, and abuse prevention.
+
+**[LuminaMine](https://roxanneardary.com/luminamine/)**  
+[Current LuminaMine specification](https://roxanneardary.com/luminamine-specification/)  
+LuminaMine supports secure multi-coin mining operations through modular algorithms, hardware management, and extensible plug-ins. Its Security and Privacy Module provides encrypted pool communications, secure API authentication, protected credentials and keys, signed updates, plug-in permissions, audit trails, and privacy controls.
+
+**[Lumora](https://roxanneardary.com/lumora/)**  
+[Current Lumora specification](https://roxanneardary.com/lumora-specification/)  
+Lumora provides an AI-assisted, open-source home for developing and hosting software across its full lifecycle. Its Security and Vulnerability Management module covers authentication, access control, secret scanning, dependency and container scanning, static and dynamic testing, malware detection, advisories, audit logs, and signed releases.
+
+**[Magistrate Title Services](https://roxanneardary.com/magistrate-title-services/)**  
+[Current Magistrate Title Services specification](https://roxanneardary.com/magistrate-title-services-specification/)  
+Magistrate Title Services is an open-source real estate title platform built around verified ownership, encrypted transaction documents, and smart escrow. Its Security Module provides enterprise-grade security controls, including AES-256 encryption, TLS 1.3 communication security, field-level encryption, role-based access control, security event monitoring, audit logging, and access tracking.
+
+**[MarketLight](https://roxanneardary.com/marketlight/)**  
+[Current MarketLight specification](https://roxanneardary.com/marketlight-specification/)  
+MarketLight defines a global marketplace for transparent commerce, verified products, trusted sellers, secure payments, and creator-driven innovation. Its Security Module covers defense-in-depth security across the platform, encryption at rest, secure credential storage, two-factor authentication, webAuthn, session security, device management, and rate limiting.
+
+**[MedFair](https://roxanneardary.com/medfair/)**  
+[Current MedFair specification](https://roxanneardary.com/medfair-specification/)  
+MedFair is an AI-powered medical debt optimization system that processes medical, financial, insurance, and legal information while verifying bills and challenging errors. Its Privacy and Security Module shall protect medical, financial, insurance, and legal information processed by MedFair.
+
+**[MediCompare](https://roxanneardary.com/medicompare/)**  
+[Current MediCompare specification](https://roxanneardary.com/medicompare-specification/)  
+MediCompare is an open-source, AI-powered global pharmacy platform designed to protect personal medication information and verify legitimate pharmacies. Its Privacy and Security Module encrypts sensitive personal and medication information, supports secure authentication and passkeys, and provides granular permissions, auditable access logs, and security monitoring.
+
+**[MedixAI](https://roxanneardary.com/medixai/)**  
+[Current MedixAI specification](https://roxanneardary.com/medixai-specification/)  
+MedixAI examines public healthcare datasets for fraud indicators while treating protection of healthcare information as part of its open-source design. Its Data Security and Privacy Module protects the integrity, confidentiality, and appropriate use of healthcare information, with encryption at rest and in transit, secure authentication, role-based access controls, and immutable analytical audit logs.
+
+[**MeshUnion**](https://roxanneardary.com/meshunion/)
+[Current MeshUnion specification](https://roxanneardary.com/meshunion-specification/)
+MeshUnion provides modular federated communications and archives protected by end-to-end encryption and participant-controlled keys. Its Authentication Module manages participant authentication, secure sessions, device authorization, and multi-factor authentication, while its Audit Module records security-sensitive events.
+
+[**MetaSpec**](https://roxanneardary.com/metaspec/)
+[Current MetaSpec specification](https://roxanneardary.com/metaspec-specification/)
+MetaSpec keeps specification development on the user's own computer inside encrypted local workspaces. Its Security Module provides authentication, role-based access, protected secrets, integrity verification, and tamper detection, with hardware-backed security support.
+
+[**MileWise**](https://roxanneardary.com/milewise/)
+[Current MileWise specification](https://roxanneardary.com/milewise-specification/)
+MileWise is an open-source AI travel planning platform that compares trip options and costs while helping travelers build budgets and savings plans. Its User Privacy and Security section protects traveler information with secure authentication, permission-based access, encrypted personal information, and provider API credential protection.
+
+[**MindCache**](https://roxanneardary.com/mindcache/)
+[Current MindCache specification](https://roxanneardary.com/mindcache-specification/)
+MindCache protects persistent agent memory with authentication, authorization, encryption, isolation, and permission-aware retrieval. Its Security Module supports access control, workspace isolation, audit logging, digital signatures, and secure memory sharing.
+
+[**MindVault**](https://roxanneardary.com/mindvault/)
+[Current MindVault specification](https://roxanneardary.com/mindvault-specification/)
+MindVault provides autonomous AI systems with modular, persistent knowledge infrastructure spanning vector intelligence, semantic understanding, memory, and reasoning. Its Vector Security Layer covers security controls for knowledge infrastructure, authentication, authorization, encryption support, secure vector access, namespace isolation, query protection, and vector poisoning detection.
+
+[**ModelAcademy**](https://roxanneardary.com/modelacademy/)
+[Current ModelAcademy specification](https://roxanneardary.com/modelacademy-specification/)
+ModelAcademy is a beginner-friendly framework for building and deploying large language models under user control. Its Security, Privacy, and Reproducibility Module protects local datasets and model artifacts, verifies artifact integrity, warns before untrusted imports, and limits undisclosed telemetry.
+
+[**ModelTrade**](https://roxanneardary.com/modeltrade/)
+[Current ModelTrade specification](https://roxanneardary.com/modeltrade-specification/)
+ModelTrade is a federated network where creators and organizations trade and license AI models, datasets, and projects through independent nodes. Its Security section calls for secure authentication, access control, session security, and file integrity appropriate to the resources and transactions supported.
+
+[**Modulora**](https://roxanneardary.com/modulora/)
+[Current Modulora specification](https://roxanneardary.com/modulora-specification/)
+Modulora lets creators retain control while publishing, pricing, licensing, and commercializing intellectual property through an AI-powered global marketplace. Its Security, Privacy, and Intellectual Property Protection module provides configurable access controls, secure storage and authorized distribution, audit records, encrypted storage, secure authentication, and controls for confidential or unpublished assets.
+
+[**Nexora**](https://roxanneardary.com/nexora/)
+[Current Nexora specification](https://roxanneardary.com/nexora-specification/)
+Nexora gives enterprises endpoint security intelligence by monitoring software use, classifying policy risk, and explaining findings through auditable AI analysis. It defends endpoints for the moment AI becomes the attacker, turning application monitoring and policy-based software risk classification into structured, auditable insight.
+
+[**Novara**](https://roxanneardary.com/novara/)
+[Current Novara specification](https://roxanneardary.com/novara-specification/)
+Novara is an open-source financial platform combining USD and Bitcoin wallets, real ID verification, payments, and AI-assisted money management. Its Authentication and Account Protection, Cryptographic Security, and AI Fraud Detection and Risk Intelligence Modules guard access, keys, sessions, transactions, and suspicious activity.
+
+[**ObsidianMind**](https://roxanneardary.com/obsidianmind/)
+[Current ObsidianMind specification](https://roxanneardary.com/obsidianmind-specification/)
+ObsidianMind is an encryption-first AI assistant platform that keeps conversations, documents, memories, and credentials under user control across local and remote models. Its Security Monitoring and Audit Module tracks security events, permissions, add-on activity, authentication, and encryption status, while its Identity and Access Management Module provides multi-factor authentication, passkeys, and granular authorization.
+
+[**OpenAudia**](https://roxanneardary.com/openaudia/)
+[Current OpenAudia specification](https://roxanneardary.com/openaudia-specification/)
+OpenAudia gives creators and communities a self hosted open source platform for publishing, discovering, and streaming ebooks, audiobooks, podcasts, and music. Its Security Module provides secure authentication, OAuth2 and JWT authentication, two factor authentication, session management, rate limiting, secure file handling, malware scanning integrations, and audit logging.
+
+[**OpenCensus**](https://roxanneardary.com/opencensus/)
+[Current OpenCensus specification](https://roxanneardary.com/opencensus-specification/)
+OpenCensus is an open-source platform for verified citizen population analysis and politically neutral electoral redistricting with protected identity records. Its Secure Identity Privacy Module combines role-based and attribute-based access controls, multi-factor authentication, tamper-evident security logs, unauthorized access detection, and independent security assessment support.
+
+[**OpenCluster**](https://roxanneardary.com/opencluster/)
+OpenCluster is a modular, federated, open-source infrastructure platform designed for sovereign AI and community-owned compute with security built into its architecture. Its modular security architecture is built around zero-trust principles, hardware attestation, secure federation, encrypted infrastructure communication, workload isolation, and infrastructure transparency.
+
+[**OpenCompanion AI**](https://roxanneardary.com/opencompanion-ai/)
+[Current OpenCompanion AI specification](https://roxanneardary.com/opencompanion-ai-specification/)
+OpenCompanion AI is a personal AI ecosystem users can customize and expand with open-source AI, with encrypted knowledge kept in sync across their devices. Its Identity, Authentication, and Access Security Module controls device authorization, permissions, and secure access to the personal AI environment.
+
+[**OpenCrawler**](https://roxanneardary.com/opencrawler/)
+[Current OpenCrawler specification](https://roxanneardary.com/opencrawler-specification/)
+OpenCrawler is an open-source search engine designed for fair, trustworthy, privacy-respecting web search. Its Security and Abuse Prevention Module detects malicious URLs and automated abuse, protects APIs and indexes, and applies secure authentication and authorization controls.
+
+[**OpenDataLedger**](https://roxanneardary.com/opendataledger/)
+[Current OpenDataLedger specification](https://roxanneardary.com/opendataledger-specification/)
+OpenDataLedger protects connected databases and APIs through a vendor-neutral, encrypted interoperability architecture. Its Zero-Trust Security Module evaluates identity, authentication state, authorization, policy, data classification, and risk state, alongside Authentication, Authorization, and Credential Vault Modules.
+
+[**OpenMail Identity**](https://roxanneardary.com/openmail-identity/)
+[Current OpenMail Identity specification](https://roxanneardary.com/openmail-identity-specification/)
+OpenMail Identity is an open system for portable email identity that lets people and organizations change providers without losing control of their addresses. Its Security Module protects address ownership, portability operations, routing changes, and identity records.
+
+[**OpenProperty**](https://roxanneardary.com/openproperty/)
+[Current OpenProperty specification](https://roxanneardary.com/openproperty-specification/)
+OpenProperty is an open-source real estate transparency platform that protects sensitive property documents and user information while supporting jurisdiction-aware property analysis. Its Privacy and Security Module protects property and user information with secure authentication, authorization, encryption, access controls, and audit logging.
+
+[**OpenPump Network**](https://roxanneardary.com/openpump-network/)
+[Current OpenPump Network specification](https://roxanneardary.com/openpump-network-specification/)
+OpenPump Network is an open-source platform for locating fueling and charging stations while limiting collection and retention of identifiable location history. Its Privacy and Security Module makes location permission optional and explains its purpose, processes location information locally when practical, minimizes collection and retention of precise location history, and prohibits the sale of identifiable user location histories.
+
+[**OpenShare**](https://roxanneardary.com/openshare/)
+[Current OpenShare specification](https://roxanneardary.com/openshare-specification/)
+OpenShare supports equitable profit-sharing conversions while protecting sensitive financial, workforce, customer, and organizational information. Its Privacy, Security, and Data Protection component provides secure authentication and authorization, role-based access controls, encryption, auditable activity records, and data retention controls.
+
+[**OpenShift**](https://roxanneardary.com/openshift/)
+[Current OpenShift specification](https://roxanneardary.com/openshift-specification/)
+OpenShift is a privacy-focused open-source shift marketplace connecting businesses with identity-verified independent contractors for flexible assignments, payments, and tax records. Its Authentication and Access Security Module provides multi-factor and passwordless authentication, passkeys, OAuth 2.0, secure sessions, suspicious login detection, role-based access, and administrative auditing.
+
+[**OpenSkill Registry**](https://roxanneardary.com/openskill-registry/)
+[Current OpenSkill Registry specification](https://roxanneardary.com/openskill-registry-specification/)
+OpenSkill Registry is a verified local skills marketplace built around identity checks, privacy controls, and secure matching. Its Identity, Citizenship Verification & Trust Module and Data Privacy & Encryption Module support multifactor authentication, least-privilege access, encrypted identity storage, and audit trails.
+
+[**OpenSynaptic**](https://roxanneardary.com/opensynaptic/)
+[Current OpenSynaptic specification](https://roxanneardary.com/opensynaptic-specification/)
+As distributed AI infrastructure, OpenSynaptic is an open-source streaming framework for real-time data processing, continuous machine learning, and high-throughput GPU data delivery. Its Security and Access Governance Module provides authentication, role-based and attribute-based access control, encryption in transit and at rest, tenant isolation, audit logging, and security event monitoring.
+
+[**Operonix**](https://roxanneardary.com/operonix/)
+[Current Operonix specification](https://roxanneardary.com/operonix-specification/)
+Operonix addresses the security side of AI agent reliability alongside automated failure detection, self-healing, execution recovery, and MCP monitoring. Its Security and Permission Enforcement Module enforces agent and tool permissions, least-privilege access, credential protection, and prompt injection detection.
+
+[**Origin**](https://roxanneardary.com/origin/)
+[Current Origin specification](https://roxanneardary.com/origin-specification/)
+Origin replaces fragmented passwords with adaptive, cryptographic authentication controlled by the individual. Its AI Security and Fraud Prevention Module evaluates authentication activity for impersonation, unusual sessions, and account takeover risk.
+
+[**Page-Agent**](https://roxanneardary.com/page-agent/)
+Page-Agent is a JavaScript framework for controlled natural language web automation with client-side execution, human verification, and end-to-end encryption. It supports end-to-end encryption for user commands and interactions, with sensitive input encrypted in the browser before transmission and decryption handled locally.
+
+[**PatentCortex**](https://roxanneardary.com/patentcortex/)
+[Current PatentCortex specification](https://roxanneardary.com/patentcortex-specification/)
+PatentCortex is an open-source AI patent intelligence engine that transforms vehicle and machinery patents into structured, searchable engineering knowledge. Its Security and Privacy Module supports local and self-hosted deployment with access controls, authentication, authorization, audit logging, encryption, and credential isolation.
+
+[**PathSafe**](https://roxanneardary.com/pathsafe/)
+[Current PathSafe specification](https://roxanneardary.com/pathsafe-specification/)
+PathSafe is an open-source disaster response platform that combines live mapping, community reports, hazard detection, safe routing, and resource coordination for community response and recovery. Its Privacy, Security, and Trust module encrypts communications and sensitive stored information, applies role-based access controls and multi-factor authentication for privileged accounts, and protects against impersonation and coordinated misinformation.
+
+[**PayHarbor**](https://roxanneardary.com/payharbor/)
+[Current PayHarbor specification](https://roxanneardary.com/payharbor-specification/)
+PayHarbor is an open-source payment platform offering encrypted merchant processing, peer-to-peer payments, digital wallets, invoicing, and fee-free infrastructure. Its Security and Encryption Module combines multi-factor and passkey authentication, suspicious-access detection, security event logging, vulnerability scanning, and protection against common web application attacks.
+
+[**PeopleLayer**](https://roxanneardary.com/peoplelayer/)
+[Current PeopleLayer specification](https://roxanneardary.com/peoplelayer-specification/)
+PeopleLayer is an open-source trust layer that protects self-sovereign identity, verifiable credentials, and portable reputation without centralized control. Its Security Module protects identity, credentials, reputation, integrations, and network communications.
+
+[**PersonaVenture**](https://roxanneardary.com/personaventure/)
+[Current PersonaVenture specification](https://roxanneardary.com/personaventure-specification/)
+PersonaVenture is an open-source AI platform that helps people turn skills, passions, and talents into entrepreneurial opportunities and sustainable income with security and privacy built into venture planning. Its Security Requirements call for end-to-end encryption, secure authentication and authorization, least privilege access, secure key management, input validation, dependency review, security testing, and vulnerability reporting.
+
+[**Phonic**](https://roxanneardary.com/phonic/)
+[Current Phonic specification](https://roxanneardary.com/phonic-specification/)
+Phonic places a privacy-first AI layer between the telephone network and its users to screen calls, block robocalls, and transcribe voicemails. Its Privacy and Security Module establishes privacy protections throughout the communication lifecycle.
+
+[**PixPay**](https://roxanneardary.com/pixpay/)
+[Current PixPay specification](https://roxanneardary.com/pixpay-specification/)
+PixPay is an open-source sponsored-media sharing platform designed to replace bot-driven ad waste with compensation for verified human sharing. Its Security and Privacy Module requires encrypted communications, encryption of sensitive stored information, secure authentication, role-based access control, cryptographic record integrity, and incident response procedures.
+
+[**PoliLytix**](https://roxanneardary.com/polilytix/)
+[Current PoliLytix specification](https://roxanneardary.com/polilytix-specification/)
+PoliLytix analyzes lawfully available public records while separating official activity from private personal information. Its Privacy, Security, and Responsible Intelligence Module encrypts sensitive operational data and credentials, applies role-based access controls, and maintains administrative audit logs.
+
+[**PrePayGuard**](https://roxanneardary.com/prepayguard/)
+[Current PrePayGuard specification](https://roxanneardary.com/prepayguard-specification/)
+PrePayGuard is an open source AI specification for proactive payment coordination that protects account balances while keeping bill payments timely and human controlled. Its Security Module covers bank connections, email connections, payment credentials, API tokens, financial documents, payment instructions, and user approvals.
+
+[**PrismAudit**](https://roxanneardary.com/prismaudit/)
+[Current PrismAudit specification](https://roxanneardary.com/prismaudit-specification/)
+PrismAudit is an AI-powered, open-source application security, privacy auditing, and data transparency platform that identifies potential backdoors, suspicious behavior, hidden data collection, unauthorized communications, and unexpected information transfers across applications, programs, browser extensions, and operating environments. Through continuous behavioral monitoring, network traffic inspection, AI-powered threat analysis, and data-flow reconstruction, it traces observable communication paths and highlights potential data leaks.
+
+[**PrivateSwitch**](https://roxanneardary.com/privateswitch/)
+[Current PrivateSwitch specification](https://roxanneardary.com/privateswitch-specification/)
+PrivateSwitch is a self-hosted AI call-routing system for controlling phone lines, screening callers, and managing communications. Its Privacy and Encryption and Spam and Call Protection modules provide encrypted transport and records, secure credentials and keys, access controls, robocall detection, and caller verification.
+
+[**PrivyKey**](https://roxanneardary.com/privykey/)
+[Current PrivyKey specification](https://roxanneardary.com/privykey-specification/)
+PrivyKey is an open-source two-factor authentication platform that protects secure logins with encrypted key management, zero-knowledge security, and privacy-first controls. Its optional Hardware Security Integration supports compatible hardware security keys, integrates available device security features, and provides hardware-backed credential protection where available, with optional external authentication device management.
+
+[**ProofLayer**](https://roxanneardary.com/prooflayer/)
+[Current ProofLayer specification](https://roxanneardary.com/prooflayer-specification/)
+ProofLayer is an open-source compliance infrastructure specification for continuous, verifiable security and compliance operations in organizations and digital services. It supports compatible SOC 2 evidence and control workflows and public-facing SOC 3 transparency reporting without representing itself as an auditor or independently certifying compliance.
+
+[**Proofora**](https://roxanneardary.com/proofora/)
+[Current Proofora specification](https://roxanneardary.com/proofora-specification/)
+Proofora is a privacy-focused identity verification protocol using biometric liveness and trusted devices for secure authentication. Its Hardware Security Plugin integrates hardware security keys, secure elements, trusted platform modules, hardware wallets, and other hardware-backed cryptographic systems.
+
+[**ProofRail**](https://roxanneardary.com/proofrail/)
+[Current ProofRail specification](https://roxanneardary.com/proofrail-specification/)
+ProofRail is an open-source financial infrastructure protocol that pairs programmable value movement with security controls for identity, authorization, and tamper detection. Its Security Core provides system-wide security controls, including cryptographic key management, authentication, authorization, secure sessions, rate limiting, replay protection, tamper detection, intrusion detection, security event monitoring, and secret management.
+
+[**ProofShield**](https://roxanneardary.com/proofshield/)
+[Current ProofShield specification](https://roxanneardary.com/proofshield-specification/)
+ProofShield is an open-source document authenticity and fraud prevention system that protects documents from forgery, unauthorized alterations, and AI-generated manipulation. Its Security module provides protections for document identity, verification records, provenance, cryptographic material, and system operations, including cryptographic integrity verification, secure identity management, authentication, authorization, key management, tamper detection, and audit logging.
+
+[**ProofStandard**](https://roxanneardary.com/proofstandard/)
+[Current ProofStandard specification](https://roxanneardary.com/proofstandard-specification/)
+ProofStandard separates subject performance from evaluation integrity in an open-source system for transparent, evidence-based professional assessment. Its Privacy, Security, and Information Protection section establishes mandatory protections for evaluation evidence, personal information, confidential records, and proprietary information, including procedures for security incidents and unauthorized access, safeguards for evidence exchange, and auditability without unnecessarily exposing protected information.
+
+[**Protego**](https://roxanneardary.com/protego/)
+[Current Protego specification](https://roxanneardary.com/protego-specification/)
+Protego is an open-source AI-powered browser privacy and security platform that blocks tracking, protects user data, analyzes extensions, handles cookie consent, and reduces intrusive ads across browsers. Its Extension Security Module shall analyze installed and active browser extensions within the capabilities permitted by the browser.
+
+[**ProvenArt**](https://roxanneardary.com/provenart/)
+[Current ProvenArt specification](https://roxanneardary.com/provenart-specification/)
+ProvenArt enables human creators to establish ownership of original works and distribute them under creator-selected licensing and payment terms. Its Security, Privacy, and Governance Module provides secure authentication, two-factor authentication, role-based permissions, encrypted transmission, fraud detection, and audit logging.
+
+[**PublicSafe**](https://roxanneardary.com/publicsafe/)
+[Current PublicSafe specification](https://roxanneardary.com/publicsafe-specification/)
+PublicSafe is an open-source browser privacy specification that protects sensitive information before it leaves the user's device. It encrypts sensitive user data locally before it is transmitted, with secure key management and transparent, user-controlled cryptographic tools across modern web browsers.
+
+[**PulsePoint**](https://roxanneardary.com/pulsepoint/)
+[Current PulsePoint specification](https://roxanneardary.com/pulsepoint-specification/)
+PulsePoint helps people find local events and activities through natural-language search, personalized recommendations, and integrated calendars. Its Security and Privacy Module provides platform-wide security and data protection capabilities, including secure account authentication, role-based access control, multi-factor authentication support, and secure password management.
+
+[**PureScript**](https://roxanneardary.com/purescript/)
+[Current PureScript specification](https://roxanneardary.com/purescript-specification/)
+PureScript is a privacy-first encrypted document writer designed to protect writing from untrusted transport and storage systems. Its Security Audit, Access Control, and Privacy Modules provide security status and warnings, document permissions, minimal telemetry, and local-first controls.
+
+[**PurposeHarness**](https://roxanneardary.com/purposeharness/)
+[Current PurposeHarness specification](https://roxanneardary.com/purposeharness-specification/)
+PurposeHarness is a universal constructor for modular AI harnesses, applying legal, consent, governance, and human-in-the-loop controls to natural-language requirements. Its Security Module provides authentication, authorization, encryption, secret management, isolation, access controls, monitoring, threat detection, and secure configuration.
+
+[**Quantara**](https://roxanneardary.com/quantara/)
+[Current Quantara specification](https://roxanneardary.com/quantara-specification/)
+Quantara connects businesses with creators who select the campaigns, products, and brands they are willing to promote on their own platforms. Its Security and Privacy module provides secure and two-factor authentication, role-based access control, encrypted communications, audit logging, consent management, and abuse prevention.
+
+[**QuantumLock**](https://roxanneardary.com/quantumlock/)
+[Current QuantumLock specification](https://roxanneardary.com/quantumlock-specification/)
+QuantumLock is an open-source, quantum-resistant Bitcoin protocol that safeguards digital assets from future quantum threats through adaptable cryptography, privacy, and resilient blockchain architecture. Its Smart Contract Security Module covers quantum-resistant security mechanisms for programmable transaction logic, quantum-resistant time locks, contract key rotation, contract versioning, contract security policies, contract upgrade controls, contract recovery mechanisms, and contract emergency controls.
+
+[**QuantumPay**](https://roxanneardary.com/quantumpay/)
+[Current QuantumPay specification](https://roxanneardary.com/quantumpay-specification/)
+QuantumPay is an open-source, next-generation payment network for secure and transparent global transactions with smart contracts and multi-currency support. Its Security and Cryptographic Services provide shared protection for accounts, financial information, communications, and transactions, including encryption in transit and at rest, secure key management, and secure API authentication.
+
+[**QuantumSettle**](https://roxanneardary.com/quantumsettle/)
+[Current QuantumSettle specification](https://roxanneardary.com/quantumsettle-specification/)
+QuantumSettle enables real-time conversion between Bitcoin and fiat with target-value settlement, intelligent liquidity routing, and commodity-backed settlement. Its Security Module protects financial assets, transaction information, credentials, settlement instructions, and system operations.
+
+[**Rulea**](https://roxanneardary.com/rulea/)
+[Current Rulea specification](https://roxanneardary.com/rulea-specification/)
+Rulea provides open-source, real-time Terms of Service guidance through AI conflict detection, clear explanations, and recommendations that help users comply before violations occur. Its Security Module covers authentication, authorization, encryption, and audit logging, with identity, permissions, encryption, audit, and services submodules.
+
+[**SafeForge**](https://roxanneardary.com/safeforge/)
+SafeForge is an open-source, AI-powered mobile app hub that enables secure app sharing with encrypted user data, sandboxed execution, and automated malware detection for trusted, transparent software distribution. It provides a secure, transparent, trust-driven environment for developers and users to build, share, and distribute apps, with encrypted user data, sandboxed execution, and automated malware detection.
+
+[**SandNet**](https://roxanneardary.com/sandnet/)
+[Current SandNet specification](https://roxanneardary.com/sandnet-specification/)
+SandNet is a privacy-first, open source game creation and virtual world ecosystem built around encrypted user data and secure login. Its Identity and Authentication Module and Security and Encryption Module provide passkeys, multi-factor authentication, end-to-end encrypted messaging, encrypted saves and workspaces, and key rotation and revocation.
+
+[**Scribly**](https://roxanneardary.com/scribly/)
+[Current Scribly specification](https://roxanneardary.com/scribly-specification/)
+Scribly gives publishers an open-source platform for blogs and content sites where they control themes, advertising, monetization, and reader privacy. Its Security, Privacy, and Data Ownership Module provides secure authentication, role-based access, web vulnerability protections, audit trails, encryption options, secrets management, and user data export and deletion.
+
+[**Secure Journal Engine**](https://roxanneardary.com/secure-journal-engine/)
+[Current Secure Journal Engine specification](https://roxanneardary.com/secure-journal-engine-specification/)
+Secure Journal Engine is a modular open-source specification for private personal journaling, built around user ownership, secure storage, search, reflection prompts, and extensible plugins. Its Secure Storage Module provides the security foundation for journal data, with private storage, access controls, authentication and authorization controls, data integrity validation, secure media references, encryption interfaces, secure deletion interfaces, backup integration, and recovery mechanisms.
+
+[**SecureCivic**](https://roxanneardary.com/securecivic/)
+[Current SecureCivic specification](https://roxanneardary.com/securecivic-specification/)
+SecureCivic is a citizen-built, open source identity verification platform for SSA adoption, built around secure identity checks, fraud alerts, and privacy protection without private data brokers. Its Security Operations and System Administration module monitors security events and supports incident response, privileged access controls, and credential lifecycle management.
+
+[**Securekit**](https://roxanneardary.com/securekit/)
+Securekit is a zero-trust execution layer that contains prompt injection and malicious tool output within controlled boundaries to prevent escalation into system-level impact. It enforces strict sandbox isolation, capability-based permissions, and intent classification so model-generated instructions do not reach the system without validation.
+
+[**SelfRoot**](https://roxanneardary.com/selfroot/)
+[Current SelfRoot specification](https://roxanneardary.com/selfroot-specification/)
+SelfRoot is privacy-first identity infrastructure for passwordless authentication, keeping biometric processing local and private keys under user or device control. It replaces passwords, centralized identity databases, and traditional biometric storage with a privacy-first authentication system that converts live human presence into cryptographic proof without storing biometric data.
+
+[**Semantic Firewall**](https://roxanneardary.com/semantic-firewall/)
+Semantic Firewall is a zero-trust privacy layer that analyzes prompts locally and replaces confidential details with safe deterministic tokens before external model processing. Rule-based redaction policies, confidence scoring, and fail-closed behavior help ensure sensitive data that cannot be safely processed is not transmitted.
+
+[**SenseAR**](https://roxanneardary.com/sensear/)
+[Current SenseAR specification](https://roxanneardary.com/sensear-specification/)
+SenseAR is an open-source AI smart glasses platform for real-time environmental awareness, navigation, object recognition, and accessibility support. Its Privacy and Security Module protects user information with local-first processing, encrypted storage and communications, secure authentication, and transparent control over environmental data.
+
+[**Sentryx**](https://roxanneardary.com/sentryx/)
+[Current Sentryx specification](https://roxanneardary.com/sentryx-specification/)
+Sentryx is a modular open-source cloud backup system with secure storage, two-factor authentication, AI-assisted backup intelligence, and enterprise-grade data protection controls. It provides secure, resilient, privacy-focused data protection with enhanced encryption, secure storage, 2FA, AI-assisted backup intelligence, storage optimization, and enterprise-grade data protection.
+
+[**SharedRail**](https://roxanneardary.com/sharedrail/)
+[Current SharedRail specification](https://roxanneardary.com/sharedrail-specification/)
+SharedRail is an open-source federated payment infrastructure for secure, encrypted, identity-based movement of value across currencies and borders. Its Security Module covers the cryptographic and security foundation for SharedRail, end-to-end encryption, encryption in transit, encryption at rest, forward secrecy, cryptographic signatures, transaction signing, and public key management.
+
+[**ShieldGrid**](https://roxanneardary.com/shieldgrid/)
+[Current ShieldGrid specification](https://roxanneardary.com/shieldgrid-specification/)
+ShieldGrid is an open-source AI cybersecurity specification for adaptive, self-updating defense against vulnerabilities, malware, trojans, and system threats across any device. Its Cloud Security Module protects cloud-connected workloads by monitoring virtual machines, containers, APIs, cloud storage, identity providers, and serverless functions.
+
+[**ShiftFill**](https://roxanneardary.com/shiftfill/)
+[Current ShiftFill specification](https://roxanneardary.com/shiftfill-specification/)
+ShiftFill is an open-source workforce management platform for posting, matching, scheduling, and completing shifts with verified workers. Its Security, Encryption, and Privacy module provides multi-factor authentication, least-privilege access, tenant isolation, sensitive-data access logging, security incident reporting, and vulnerability disclosure.
+
+[**SignalGraph**](https://roxanneardary.com/signalgraph/)
+[Current SignalGraph specification](https://roxanneardary.com/signalgraph-specification/)
+SignalGraph is an open-source evidence and ranking system designed to make AI recommendations transparent, geographically relevant, and independent of paid influence. Its Privacy and Security module minimizes personal data collection, separates entity verification from user identity, protects sensitive evidence, and secures APIs and ranking configurations.
+
+[**SignalWorks**](https://roxanneardary.com/signalworks/)
+[Current SignalWorks specification](https://roxanneardary.com/signalworks-specification/)
+SignalWorks is an open-source platform for managing and distributing live television channels through scalable streaming infrastructure. Its Security, Identity, and Governance module provides secure authentication, multi-factor authentication, encrypted communications, audit logging, and security event monitoring.
+
+[**Singularity**](https://roxanneardary.com/singularity/)
+[Current Singularity specification](https://roxanneardary.com/singularity-specification/)
+Singularity is an open-source universal SDK for connecting APIs, LLMs, and AI services through standardized, plugin-extensible interfaces. Its Authentication and Security Module and Security and Access Control Plugin provide centralized authentication, secure credential management, role-based access control, permission management, credential vault integrations, secret rotation, audit logging, and policy enforcement.
+
+[**SmartVault**](https://roxanneardary.com/smartvault-2/)
+[Current SmartVault specification](https://roxanneardary.com/smartvault-specification/)
+SmartVault delivers secure, transparent banking administration for mutual savings banks, combining AI, fintech, encrypted depositor data, and comprehensive operational management. Its Security Operations and Threat Intelligence core module monitors system activity for threats and suspicious access, detects unauthorized access and privilege escalation, and supports security event collection, correlation, investigation, and incident response.
+
+[**Solidus**](https://roxanneardary.com/solidus/)
+[Current Solidus specification](https://roxanneardary.com/solidus-specification/)
+Solidus gives individuals, businesses, institutions, and commissioned notaries secure control over legally significant documents. Its Cryptographic Security and Administration and Access Control modules protect documents with encryption, multi-factor authentication, passkeys, role-based access controls, and security event logging.
+
+[**SourceCart**](https://roxanneardary.com/sourcecart/)
+[Current SourceCart specification](https://roxanneardary.com/sourcecart-specification/)
+SourceCart is an AI-powered, open-source comparison shopping platform designed around transparency, vendor neutrality, privacy, interoperability, and extensibility. Its Privacy, Security, and Transparency module uses a privacy-first architecture with encrypted communications and secure API authentication.
+
+[**SourceTruth**](https://roxanneardary.com/sourcetruth/)
+[Current SourceTruth specification](https://roxanneardary.com/sourcetruth-specification/)
+SourceTruth is an AI-powered QR code intelligence platform that examines encoded payloads, redirect chains, domains, infrastructure, and payment processors behind a scan. Its Privacy and Security Management Module protects user information and diagnostic records with local-first processing, encryption at rest and in transit, sandboxed destination inspection, and credential harvesting protection.
+
+[**Sovereign Sheets**](https://roxanneardary.com/sovereign-sheets/)
+[Current Sovereign Sheets specification](https://roxanneardary.com/sovereign-sheets-specification/)
+Sovereign Sheets is an open-source spreadsheet and data platform designed around user ownership, granular permissions, auditable operations, and encryption throughout the data lifecycle. Its Security and Encryption Module covers encryption by default, at rest, and in transit, access control, secure key management, key rotation, and access revocation, and its Plugin Security provisions restrict plugin data, network, and API access.
+
+[**SpectraLab**](https://roxanneardary.com/spectralab/)
+[Current SpectraLab specification](https://roxanneardary.com/spectralab-specification/)
+SpectraLab brings photorealistic image synthesis under user control with invisible provenance watermarking and transparent training data. Its Privacy and Security Module provides access control, authentication for protected services, encryption for supported stored data, secure API access, dependency integrity checks, and model artifact verification.
+
+[**StateLight**](https://roxanneardary.com/statelight/)
+[Current StateLight specification](https://roxanneardary.com/statelight-specification/)
+StateLight is an open-source public intelligence and transparency platform that tracks government spending, financial disclosures, corporate relationships, and legislation through continuously updated public data. Its Security, Privacy, and Governance Module protects user accounts and research workspaces with encrypted sensitive account and authentication information, role-based access controls, and security and administrative audit logs.
+
+[**StatuteMind**](https://roxanneardary.com/statutemind/)
+[Current StatuteMind specification](https://roxanneardary.com/statutemind-specification/)
+StatuteMind is an open-source framework for checking AI responses against applicable laws and guiding users toward lawful alternatives and reform pathways. Its Privacy and Security Module protects user information and secures system operations, with data minimization, user privacy protections, GDPR and CCPA compliance support, secure logging, encryption support, access controls, and audit permissions.
+
+[**StockForensics**](https://roxanneardary.com/stockforensics/)
+[Current StockForensics specification](https://roxanneardary.com/stockforensics-specification/)
+StockForensics is an open-source financial forensics platform for investigating share structure, short interest, failures to deliver, securities lending, and potential trading irregularities. Its User Management and Security module provides role-based access, credential and session protection, audit records, and secure handling of private investigation material.
+
+[**SunlightLedger**](https://roxanneardary.com/sunlightledger/)
+[Current SunlightLedger specification](https://roxanneardary.com/sunlightledger-specification/)
+SunlightLedger provides a protected public evidence platform for documenting tax preparation misconduct, deceptive billing, accounting malpractice, and financial exploitation. Its Privacy, Security, and Identity Protection Module encrypts evidence, redacts sensitive identifiers, separates confidential records from public cases, and applies role-based access, multi-factor authentication, and immutable audit records.
+
+[**SynapCache**](https://roxanneardary.com/synapcache/)
+[Current SynapCache specification](https://roxanneardary.com/synapcache-specification/)
+SynapCache is an open-source distributed LLM cache built with privacy, provenance, integrity, versioning, and auditability for cached AI information. Its Security Plugins may provide additional authentication mechanisms, additional authorization policies, advanced privacy controls, sensitive-data detection, custom encryption policies, and compliance-specific controls.
+
+[**TalentBeacon**](https://roxanneardary.com/talentbeacon/)
+[Current TalentBeacon specification](https://roxanneardary.com/talentbeacon-specification/)
+TalentBeacon connects employers and job seekers through detailed listings, secure applications, and customized skills assessments in an open-source hiring platform. Its Additional Security Plugins add hardware security key integration, security information and event management integration, external security monitoring, and extended security audit capabilities.
+
+[**Tax Accountability System**](https://roxanneardary.com/tax-accountability-system/)
+[Current Tax Accountability System specification](https://roxanneardary.com/tax-accountability-system-specification/)
+Tax Accountability System is a modular framework for accountable property tax recovery, a 24-month redemption period, government forfeiture, transparent public sales, and equal homestead rebates. Its Security & Privacy Module protects sensitive records with role-based access control, encryption, secure document storage, audit logging, and fraud detection.
+
+[**TaxGenie**](https://roxanneardary.com/taxgenie/)
+[Current TaxGenie specification](https://roxanneardary.com/taxgenie-specification/)
+TaxGenie is an open-source, privacy-first AI tax platform with a local-first, zero-knowledge compatible, end-to-end encrypted architecture powered by AxiomTaxAI. Its Security Module covers AES-256 encryption, TLS encryption, local encryption keys, zero-knowledge option, secure backups, multi-factor authentication, and session management.
+
+[**The Evidence Constitution**](https://roxanneardary.com/the-evidence-constitution/)
+[Current The Evidence Constitution specification](https://roxanneardary.com/the-evidence-constitution-specification/)
+The Evidence Constitution is an open-source multiplayer investigative simulation with protected case state, hidden evidence, and controlled access to investigative information. Its Integrity, Security, and Fairness Module provides authoritative case state, evidence access controls, anti-spoiler protections, and case data integrity verification.
+
+[**Thermagenix**](https://roxanneardary.com/thermagenix/)
+[Current Thermagenix specification](https://roxanneardary.com/thermagenix-specification/)
+Thermagenix is an open-source modular specification for thermal imaging and thermography, spanning AI-assisted diagnostics, medical thermography, thermal analysis, and predictive intelligence. Its Security, Privacy and Access Control module provides data encryption in transit and at rest, authentication and role-based access control, and privacy-preserving analytics.
+
+[**Transparion**](https://roxanneardary.com/transparion/)
+[Current Transparion specification](https://roxanneardary.com/transparion-specification/)
+Transparion protects recommendation accountability with explainable, evidence-based, and auditable processes for evaluating, scoring, ranking, and generating AI recommendations. Its Privacy, Security & Data Governance module covers data minimization, purpose limitation, user information protection, access control and authorization, sensitive information handling, retention and deletion, secure audit records, and protection against unauthorized modification of recommendation records.
+
+[**TrueOwnerOS**](https://roxanneardary.com/trueowneros/)
+[Current TrueOwnerOS specification](https://roxanneardary.com/trueowneros-specification/)
+TrueOwnerOS traces hidden ownership and control of mission-critical properties while protecting the integrity of its public ownership record. Its Governance and Security Module protects system integrity with role-based and API access controls, audit logging, privacy safeguards, and unauthorized modification protection.
+
+[**TrustLedger**](https://roxanneardary.com/trustledger/)
+[Current TrustLedger specification](https://roxanneardary.com/trustledger-specification/)
+TrustLedger is an AI-powered platform for creating and administering trusts, with legal research, customized agreements, tax intelligence, verified financial protection, and investment optimization. Its Privacy, Security, and Records Management module applies encryption in storage and transmission, secure and multifactor authentication, role-based access, audit trails, and controlled document sharing for confidential trust records.
+
+[**TrustLens**](https://roxanneardary.com/trustlens/)
+[Current TrustLens specification](https://roxanneardary.com/trustlens-specification/)
+TrustLens helps sellers prepare disclosure-ready property listings with AI-assisted legal guidance, permit verification, inspection planning, document analysis, and buyer-question anticipation. Its Security and Privacy Module protects property documentation and user information through secure authentication, encrypted storage and communication, access controls, and controlled document sharing.
+
+[**Umbrix**](https://roxanneardary.com/umbrix/)
+[Current Umbrix specification](https://roxanneardary.com/umbrix-specification/)
+Umbrix is a commercial-grade open-source VPN providing adaptive privacy, network obfuscation, encrypted communications, and application isolation. Its Core Security Module covers system-wide defensive capabilities, MITM detection, replay detection, route integrity validation, node behavior validation, protocol downgrade protection, configuration validation, and security event detection.
+
+[**UrbanLayer**](https://roxanneardary.com/urbanlayer/)
+[Current UrbanLayer specification](https://roxanneardary.com/urbanlayer-specification/)
+UrbanLayer is an open-source municipal platform for structured zoning, permitting, and regulatory data used in local governance. Its Security Module provides platform security controls, including authentication, authorization, role-based access, permission management, secure document access, audit logging, administrative controls, data access controls, and configuration protection.
+
+[**Vanta**](https://roxanneardary.com/vanta/)
+[Current Vanta specification](https://roxanneardary.com/vanta-specification/)
+Vanta is a privacy-first open-source AI assistant combining conversation, anonymous internet research, encrypted personal data, reasoning, voice and visual intelligence, and autonomous task automation. Its Security and Permissions Module provides authentication, granular module and plugin permissions, encrypted secrets management, sandboxed plugin execution, prompt-injection protection, and user-visible audit history.
+
+[**Vehicle Overlay System (VOS)**](https://roxanneardary.com/vehicle-overlay-system/)
+[Current Vehicle Overlay System (VOS) specification](https://roxanneardary.com/vehicle-overlay-system-specification/)
+Vehicle Overlay System (VOS) is a retrofit platform that adds secure AI, satellite connectivity, edge computing, diagnostics, hotspots, and V2X networking to existing vehicles under zero-trust controls. Its Security Module provides encryption, secure authentication, hardware-backed identity, secure boot, key management, access control, intrusion detection, and threat monitoring, while its Vehicle Network Security Module monitors CAN traffic and protects vehicle communication interfaces.
+
+[**Velora**](https://roxanneardary.com/velora/)
+[Current Velora specification](https://roxanneardary.com/velora-specification/)
+Velora is a modular, locally controlled language intelligence platform with advanced processing, retrieval, analysis, and extensible workflows. Its Security and Privacy module provides controls for protecting local data and processing environments, with local-first processing, access controls, permission management, secure configuration, data isolation, audit logging, and data retention and deletion controls.
+
+[**Velyndor**](https://roxanneardary.com/velyndor/)
+[Current Velyndor specification](https://roxanneardary.com/velyndor-specification/)
+Velyndor is an AI-driven multiplayer role-playing game with dynamic world generation, tactical combat, professional skills, and player-shaped communities. Its Security and Integrity Module provides secure authentication, account protection, permissions, server-side validation, anti-cheat controls, exploit detection, and audit records.
+
+[**Vexa**](https://roxanneardary.com/vexa/)
+Vexa is a privacy-first AI orchestration system that filters enterprise-tool workflows through privacy rules and a zero-trust execution model. Its Privacy Gateway Layer enforces strict data minimization and filtering before information reaches external tools, with sensitive data redacted, anonymized, or aggregated under user or organization policy rules.
+
+[**VibraBid**](https://roxanneardary.com/vibrabid/)
+[Current VibraBid specification](https://roxanneardary.com/vibrabid-specification/)
+VibraBid is an open-source, modular auction and marketplace platform whose real-time bidding and customizable deployments serve businesses, industries, gaming communities, and entertainment venues. Its VibeShield: Security, Identity, and Trust module provides secure authentication, multi-factor authentication, authorization, identity verification, suspicious-login and bid-abuse detection, bot detection, encryption in transit and at rest, security monitoring, and incident response.
+
+[**VigilQuantum**](https://roxanneardary.com/vigilquantum/)
+[Current VigilQuantum specification](https://roxanneardary.com/vigilquantum-specification/)
+VigilQuantum is a quantum operating system built around autonomous threat detection, containment, and recovery. Its Autonomous Cybersecurity Framework includes a Quantum Security Engine, Threat Detection System, Quantum Intrusion Detection, and Adaptive Security Sandbox.
+
+[**VoxPersona**](https://roxanneardary.com/voxpersona/)
+[Current VoxPersona specification](https://roxanneardary.com/voxpersona-specification/)
+VoxPersona creates customizable, source-bound assistants from approved content, answering in text, voice, or video with links back to the original material. Its Security, Privacy, and Access Governance module covers role-based permissions, authentication and authorization, secure knowledge storage, protected API access, collection isolation, prompt-injection protection, auditing, logging, and configurable deletion.
+
+[**WealthGuard**](https://roxanneardary.com/wealthguard/)
+[Current WealthGuard specification](https://roxanneardary.com/wealthguard-specification/)
+WealthGuard is an open-source retirement and generational wealth planner that protects sensitive financial data while supporting AI, tax, investment, and inheritance planning. Its Data Security Module and End-to-End Encryption Module provide user-controlled keys, encrypted backups and sharing, secure device authorization, and client-side encryption.
+
+[**WildTwin**](https://roxanneardary.com/wildtwin/)
+[Current WildTwin specification](https://roxanneardary.com/wildtwin-specification/)
+WildTwin is an open-source forest intelligence platform that uses seismic sensors, weather data, AI, and a digital twin to monitor and simulate woodland ecosystems. Its Security and Privacy module provides authentication, role-based permissions, protected sensor communications, secure device identity, and audit records.
+
+[**YieldGrid**](https://roxanneardary.com/yieldgrid/)
+[Current YieldGrid specification](https://roxanneardary.com/yieldgrid-specification/)
+YieldGrid is an open-source participation economy framework that combines verified contribution tracking, AI-driven analysis, and transparent profit sharing for equal pay across industries. Its Security features include encryption, secure authentication, role-based permissions, multi-factor authentication, API security, secure payments, audit trails, compliance reporting, backup support, and disaster recovery.
+
+[**Zenith**](https://roxanneardary.com/zenith/)
+[Current Zenith specification](https://roxanneardary.com/zenith-specification/)
+Zenith is an open-source, encrypted-by-default router featuring advanced network security, zero-trust access controls, intrusion detection, privacy protection, and verifiable firmware. It is designed to make encryption, privacy, transparency, and user control fundamental requirements of network connectivity, with mandatory encryption for outbound traffic and verifiable firmware.
+
+[**Zypher**](https://roxanneardary.com/zypher/)
+[Current Zypher specification](https://roxanneardary.com/zypher-specification/)
+Zypher is an open-source authentication specification that separates verified human identity from personal information disclosure across participating services. Its Cryptographic Security Module and Security Auditing and Transparency Module support secure key generation, replay and impersonation protection, independent audits, vulnerability disclosure, and audit trail integrity.
+
+---
+
+## Specification Branding License (SBL)
+### Standard
+- Fully AGPL-3.0+ compliant system
+- Copyleft enforced for network deployments
+- Required attribution:
+  - Roxanne Ardary
+  - [https://roxanneardary.com/](https://roxanneardary.com/)
+
+### Optional
+
+- **Specification Branding License (SBL)**
+  - Attribution-free commercial deployment
+  - Pricing based on scale, usage, and deployment scope
+  - Buy the Basket: [https://roxanneardary.com/cybersecurity-specifications/](https://roxanneardary.com/cybersecurity-specifications/)
+
 ---
 
 ## License & Notice Requirements
